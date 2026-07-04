@@ -23,5 +23,8 @@
   "bugs": {
     "url": "https://github.com/Atelier-Creation/urbanbridgeLogistics/issues"
   },
-  "homepage": "https://github.com/Atelier-Creation/urbanbridgeLogistics#readme"
+  "homepage": "https://github.com/Atelier-Creation/urbanbridgeLogistics#readme",
+  "dependencies": {
+    "@squoosh/lib": "^0.3.1"
+  }
 }
