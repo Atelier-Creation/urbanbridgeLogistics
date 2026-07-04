@@ -43,19 +43,19 @@
       "image": "https://www.urbanbridgelogistics.com/assets/sitepreview.png",
       "@id": "https://www.urbanbridgelogistics.com/#organization",
       "url": "https://www.urbanbridgelogistics.com/",
-      "telephone": "+9188888888",
-      "email": "info@urbanbridgelogistics.com",
+      "telephone": "+65 84672723",
+      "email": "operations@urbanbridgelogistics.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "10 Bulim Ave, Jurong Innovation District",
+        "streetAddress": "68 Circular Road, #02-01",
         "addressLocality": "Singapore",
-        "postalCode": "648177",
+        "postalCode": "049422",
         "addressCountry": "SG"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 1.3521,
-        "longitude": 103.8198
+        "latitude": 1.2864517545053834,
+        "longitude": 103.84276178097044
       },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
@@ -83,41 +83,8 @@
     href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
     rel="stylesheet">
 
-  <!-- Tailwind CSS Local -->
-  <script src="vendor/tailwind.js"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              primary: '#005C3B',     // Primary Green
-              secondary: '#0A734D',   // Secondary Green
-              accent: '#D4A017',      // Accent Gold
-              lightGold: '#E5B84A',   // Light Gold
-              bg: '#F8F9FA',          // Background
-              darkText: '#1F2937',    // Dark Text
-              white: '#FFFFFF',
-              cardBg: 'rgba(255, 255, 255, 0.85)',
-            }
-          },
-          fontFamily: {
-            Manrope: ['Manrope', 'sans-serif'],
-            Jakarta: ['Plus Jakarta Sans', 'sans-serif'],
-          },
-          borderRadius: {
-            'custom': '20px',
-            'premium': '24px',
-          },
-          boxShadow: {
-            'premium': '0 20px 40px -15px rgba(0, 92, 59, 0.08)',
-            'premium-hover': '0 30px 60px -10px rgba(0, 92, 59, 0.15)',
-            'gold-glow': '0 0 25px rgba(212, 160, 23, 0.25)',
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Compiled Tailwind CSS for High Performance -->
+  <link rel="stylesheet" href="dist/output.css">
 
   <!-- Lucide Icons Local -->
   <script src="vendor/lucide.min.js"></script>
@@ -379,9 +346,9 @@
   </div>
 
   <!-- SECTION 1 — NAVIGATION (Semantic Header) -->
-  <header class="fixed top-4 left-0 w-full z-50 px-0 md:px-8 transition-all duration-300" id="navbar-container">
+  <header class="fixed top-4 left-0 w-full z-50 px-0 transition-all duration-800" id="navbar-container">
     <nav id="navbar"
-      class="glass-nav shadow-lg rounded-full h-16 px-6 md:px-8 max-w-7xl mx-auto flex items-center justify-between border border-white/40">
+      class="glass-nav shadow-lg rounded-full h-16 px-6 md:px-8 max-w-7xl mx-auto flex items-center justify-between border border-white/40 transition-all duration-800">
       <!-- Logo -->
       <a href="#home" class="h-full flex items-center group focus:outline-none"
         aria-label="UrbanBridge Logistics Homepage">
@@ -461,1526 +428,1582 @@
   <main>
     <!-- SECTION 2 — HERO SECTION -->
     <section id="home"
-    class="relative min-h-screen flex flex-col lg:flex-row lg:items-center pt-24 md:pt-32 pb-16 px-4 md:px-8 xl:px-16 overflow-hidden">
-    <!-- Clean Off-White Background with Soft Ambient Highlights -->
-    <div class="absolute inset-0 z-0 bg-brand-bg">
-      <div class="absolute -top-40 -left-40 w-96 h-96 bg-brand-primary/10 rounded-full blur-[120px]"></div>
-      <div
-        class="absolute bottom-10 right-10 w-[500px] h-[500px] bg-brand-accent/10 rounded-full blur-[150px] hidden lg:block">
+      class="relative min-h-screen flex flex-col lg:flex-row lg:items-center pt-24 md:pt-32 pb-16 px-4 md:px-8 xl:px-16 overflow-hidden">
+      <!-- Clean Off-White Background with Soft Ambient Highlights -->
+      <div class="absolute inset-0 z-0 bg-brand-bg">
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-brand-primary/10 rounded-full blur-[120px]"></div>
+        <div
+          class="absolute bottom-10 right-10 w-[500px] h-[500px] bg-brand-accent/10 rounded-full blur-[150px] hidden lg:block">
+        </div>
+        <div
+          class="absolute top-[20%] right-[10%] w-[300px] h-[300px] bg-brand-secondary/5 rounded-full blur-[100px] hidden lg:block">
+        </div>
       </div>
-      <div
-        class="absolute top-[20%] right-[10%] w-[300px] h-[300px] bg-brand-secondary/5 rounded-full blur-[100px] hidden lg:block">
-      </div>
-    </div>
 
-    <!-- Floating Cargo Box Graphics (GSAP Animated) -->
+      <!-- Floating Cargo Box Graphics (GSAP Animated) -->
 
 
-    <!-- Main Container -->
-    <div class="relative max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center z-20">
+      <!-- Main Container -->
+      <div class="relative max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center z-20">
 
-      <!-- LEFT SIDE (Content) -->
-      <div class="lg:col-span-7 text-brand-dark flex flex-col items-start gap-2 lg:gap-5 hero-text-container">
-        <!-- Badge -->
-        <span
-          class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-primary/10 border border-brand-primary/20 text-brand-primary text-[0.5rem] sm:text-sm font-semibold tracking-wider uppercase backdrop-blur-sm hero-badge opacity-0">
-          <i data-lucide="shield-check" class="w-4 h-4 text-brand-primary"></i>
-          Trusted Warehousing & Logistics Partner
-        </span>
-
-        <!-- Headline -->
-        <h1
-          class="text-[26px] sm:text-5xl md:text-6xl lg:text-7xl font-extrabold font-outfit leading-[1.15] tracking-tight text-brand-primary hero-title opacity-0">
-          Bridging Storage,<br class="hidden sm:inline">
+        <!-- LEFT SIDE (Content) -->
+        <div class="lg:col-span-7 text-brand-dark flex flex-col items-start gap-2 lg:gap-5 hero-text-container">
+          <!-- Badge -->
           <span
-            class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-brand-lightGold">Fulfillment</span>
-          & Logistics Excellence
-        </h1>
+            class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-primary/10 border border-brand-primary/20 text-brand-primary text-[0.5rem] sm:text-sm font-semibold tracking-wider uppercase backdrop-blur-sm hero-badge opacity-0">
+            <i data-lucide="shield-check" class="w-4 h-4 text-brand-primary"></i>
+            Trusted Warehousing & Logistics Partner
+          </span>
 
-        <!-- Buttons -->
+          <!-- Headline -->
+          <h1
+            class="text-[26px] sm:text-5xl md:text-6xl lg:text-7xl font-extrabold font-outfit leading-[1.15] tracking-tight text-brand-primary hero-title opacity-0">
+            Bridging Storage,<br class="hidden sm:inline">
+            <span
+              class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-brand-lightGold">Fulfillment</span>
+            & Logistics Excellence
+          </h1>
+
+          <!-- Buttons -->
+          <div
+            class="flex flex-col sm:flex-row items-start sm:items-center gap-4 w-full sm:w-auto mt-4 hero-buttons opacity-0">
+            <button onclick="openQuoteModal()"
+              class="w-full sm:w-auto inline-flex items-center justify-center bg-brand-accent hover:bg-brand-lightGold text-brand-dark px-8 py-4 rounded-xl sm:rounded-full font-bold uppercase tracking-wider text-sm transition-all duration-300 shadow-lg shadow-brand-accent/20 hover:scale-[1.02] active:scale-[0.98]">
+              Request Free Quote
+            </button>
+            <a href="tel:+65 84672723"
+              class="inline-flex items-center justify-center text-brand-primary hover:text-brand-accent font-bold uppercase tracking-wider text-xs transition-all duration-300 py-2 gap-2 mt-2 sm:mt-0 group">
+              <span>Call Our Team Now</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
+            </a>
+          </div>
+
+          <!-- Trust Indicators -->
+          <div
+            class="flex flex-wrap items-center gap-4 lg:gap-6 border-t border-gray-200 pt-6 w-full hero-trust opacity-0">
+            <div class="flex items-center gap-2">
+              <div class="w-5 h-5 bg-brand-primary rounded-full flex items-center justify-center text-white shadow-sm">
+                <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+              </div>
+              <span class="text-[14px] font-semibold tracking-wide text-brand-dark/90">Fast Response</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="w-5 h-5 bg-brand-primary rounded-full flex items-center justify-center text-white shadow-sm">
+                <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+              </div>
+              <span class="text-[14px] font-semibold tracking-wide text-brand-dark/90">Flexible Storage</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="w-5 h-5 bg-brand-primary rounded-full flex items-center justify-center text-white shadow-sm">
+                <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+              </div>
+              <span class="text-[14px] font-semibold tracking-wide text-brand-dark/90">Skilled Workforce</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Placeholder inside the grid to keep the layout split on large screens -->
+      <div class="lg:col-span-5 hidden lg:block"></div>
+      </div>
+
+      <!-- RIGHT SIDE: Infinite Scrolling Image Grid -->
+      <div
+        class="relative lg:absolute lg:right-0 lg:top-0 lg:bottom-0 w-full lg:w-[40%] xl:w-[43%] 2xl:w-[45%] block hero-form-container opacity-0 z-10 overflow-hidden mt-10 lg:mt-0 h-[280px] sm:h-[380px] lg:h-full">
+        <!-- Ambient fading overlays -->
         <div
-          class="flex flex-col sm:flex-row items-start sm:items-center gap-4 w-full sm:w-auto mt-4 hero-buttons opacity-0">
-          <button onclick="openQuoteModal()"
-            class="w-full sm:w-auto inline-flex items-center justify-center bg-brand-accent hover:bg-brand-lightGold text-brand-dark px-8 py-4 rounded-xl sm:rounded-full font-bold uppercase tracking-wider text-sm transition-all duration-300 shadow-lg shadow-brand-accent/20 hover:scale-[1.02] active:scale-[0.98]">
-            Request Free Quote
-          </button>
-          <a href="tel:+91 88888888"
-            class="inline-flex items-center justify-center text-brand-primary hover:text-brand-accent font-bold uppercase tracking-wider text-xs transition-all duration-300 py-2 gap-2 mt-2 sm:mt-0 group">
-            <span>Call Our Team Now</span>
-            <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
-          </a>
+          class="absolute inset-x-0 top-0 h-16 lg:h-36 bg-gradient-to-b from-brand-bg via-brand-bg/85 to-transparent z-10 pointer-events-none">
         </div>
-
-        <!-- Trust Indicators -->
         <div
-          class="flex flex-wrap items-center gap-4 lg:gap-6 border-t border-gray-200 pt-6 w-full hero-trust opacity-0">
-          <div class="flex items-center gap-2">
-            <div class="w-5 h-5 bg-brand-primary rounded-full flex items-center justify-center text-white shadow-sm">
-              <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+          class="absolute inset-x-0 bottom-0 h-16 lg:h-36 bg-gradient-to-t from-brand-bg via-brand-bg/85 to-transparent z-10 pointer-events-none">
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 h-full p-2 lg:p-4 lg:pt-28 lg:pb-12">
+          <!-- Column 1 (Scrolls Up) -->
+          <div class="flex flex-col gap-3 animate-scroll-up">
+            <!-- Card 1 -->
+            <div
+              class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
+              <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=400&auto=format&fit=crop"
+                alt="Warehouse storage logistics" class="w-full h-28 sm:h-36 lg:h-80 object-cover">
             </div>
-            <span class="text-[14px] font-semibold tracking-wide text-brand-dark/90">Fast Response</span>
-          </div>
-          <div class="flex items-center gap-2">
-            <div class="w-5 h-5 bg-brand-primary rounded-full flex items-center justify-center text-white shadow-sm">
-              <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+            <!-- Card 2 -->
+            <div
+              class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
+              <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=400&auto=format&fit=crop"
+                alt="Forklift working in logistics warehouse" class="w-full h-32 sm:h-44 lg:h-96 object-cover">
             </div>
-            <span class="text-[14px] font-semibold tracking-wide text-brand-dark/90">Flexible Storage</span>
-          </div>
-          <div class="flex items-center gap-2">
-            <div class="w-5 h-5 bg-brand-primary rounded-full flex items-center justify-center text-white shadow-sm">
-              <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+            <!-- Card 3 -->
+            <div
+              class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
+              <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=400&auto=format&fit=crop"
+                alt="Warehouse staff logistics" class="w-full h-24 sm:h-32 lg:h-72 object-cover">
             </div>
-            <span class="text-[14px] font-semibold tracking-wide text-brand-dark/90">Skilled Workforce</span>
+            <!-- Duplicate Card 1 -->
+            <div
+              class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
+              <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=400&auto=format&fit=crop"
+                alt="Warehouse storage logistics" class="w-full h-28 sm:h-36 lg:h-80 object-cover">
+            </div>
+            <!-- Duplicate Card 2 -->
+            <div
+              class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
+              <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=400&auto=format&fit=crop"
+                alt="Forklift working in logistics warehouse" class="w-full h-32 sm:h-44 lg:h-96 object-cover">
+            </div>
+            <!-- Duplicate Card 3 -->
+            <div
+              class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
+              <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=400&auto=format&fit=crop"
+                alt="Warehouse staff logistics" class="w-full h-24 sm:h-32 lg:h-72 object-cover">
+            </div>
+          </div>
+
+          <!-- Column 2 (Scrolls Down) -->
+          <div class="flex flex-col gap-3 animate-scroll-down">
+            <!-- Card 4 -->
+            <div
+              class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
+              <img src="https://images.unsplash.com/photo-1580674684081-7617fbf3d745?q=80&w=400&auto=format&fit=crop"
+                alt="Logistics cargo dispatch" class="w-full h-24 sm:h-32 lg:h-72 object-cover">
+            </div>
+            <!-- Card 5 -->
+            <div
+              class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
+              <img src="https://images.unsplash.com/photo-1578857371787-189d8b9eda84?q=80&w=400&auto=format&fit=crop"
+                alt="Logistics materials supply packing" class="w-full h-32 sm:h-44 lg:h-96 object-cover">
+            </div>
+            <!-- Card 6 -->
+            <div
+              class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
+              <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?q=80&w=400&auto=format&fit=crop"
+                alt="Fulfillment shipping cargo" class="w-full h-28 sm:h-36 lg:h-80 object-cover">
+            </div>
+            <!-- Duplicate Card 4 -->
+            <div
+              class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
+              <img src="https://images.unsplash.com/photo-1580674684081-7617fbf3d745?q=80&w=400&auto=format&fit=crop"
+                alt="Logistics cargo dispatch" class="w-full h-24 sm:h-32 lg:h-72 object-cover">
+            </div>
+            <!-- Duplicate Card 5 -->
+            <div
+              class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
+              <img src="https://images.unsplash.com/photo-1578857371787-189d8b9eda84?q=80&w=400&auto=format&fit=crop"
+                alt="Logistics materials supply packing" class="w-full h-32 sm:h-44 lg:h-96 object-cover">
+            </div>
+            <!-- Duplicate Card 6 -->
+            <div
+              class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
+              <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?q=80&w=400&auto=format&fit=crop"
+                alt="Fulfillment shipping cargo" class="w-full h-28 sm:h-36 lg:h-80 object-cover">
+            </div>
           </div>
         </div>
-      </div>
-    </div>
-    <!-- Placeholder inside the grid to keep the layout split on large screens -->
-    <div class="lg:col-span-5 hidden lg:block"></div>
-    </div>
-    
-    <!-- RIGHT SIDE: Infinite Scrolling Image Grid -->
-    <div
-      class="relative lg:absolute lg:right-0 lg:top-0 lg:bottom-0 w-full lg:w-[40%] xl:w-[43%] 2xl:w-[45%] block hero-form-container opacity-0 z-10 overflow-hidden mt-10 lg:mt-0 h-[280px] sm:h-[380px] lg:h-full">
-      <!-- Ambient fading overlays -->
-      <div
-        class="absolute inset-x-0 top-0 h-16 lg:h-36 bg-gradient-to-b from-brand-bg via-brand-bg/85 to-transparent z-10 pointer-events-none">
-      </div>
-      <div
-        class="absolute inset-x-0 bottom-0 h-16 lg:h-36 bg-gradient-to-t from-brand-bg via-brand-bg/85 to-transparent z-10 pointer-events-none">
-      </div>
 
-      <div class="grid grid-cols-2 gap-3 h-full p-2 lg:p-4 lg:pt-28 lg:pb-12">
-        <!-- Column 1 (Scrolls Up) -->
-        <div class="flex flex-col gap-3 animate-scroll-up">
-          <!-- Card 1 -->
-          <div
-            class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
-            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=400&auto=format&fit=crop"
-              alt="Warehouse storage logistics" class="w-full h-28 sm:h-36 lg:h-80 object-cover">
-          </div>
-          <!-- Card 2 -->
-          <div
-            class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
-            <img src="/assets/images/industrial-building-large-warehouse-interior-with-forklift-palette-with-goods-shelves.jpg.webp"
-              alt="Forklift working in logistics warehouse" class="w-full h-32 sm:h-44 lg:h-96 object-cover">
-          </div>
-          <!-- Card 3 -->
-          <div
-            class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
-            <img src="/assets/images/low-angle-view-happy-warehouse-workers-communicating-while-working-with-shipment-industrial-storage-compartment.jpg (2).webp"
-              alt="Warehouse staff logistics" class="w-full h-24 sm:h-32 lg:h-72 object-cover">
-          </div>
-          <!-- Duplicate Card 1 -->
-          <div
-            class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
-            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=400&auto=format&fit=crop"
-              alt="Warehouse storage logistics" class="w-full h-28 sm:h-36 lg:h-80 object-cover">
-          </div>
-          <!-- Duplicate Card 2 -->
-          <div
-            class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
-            <img src="/assets/images/industrial-building-large-warehouse-interior-with-forklift-palette-with-goods-shelves.jpg.webp"
-              alt="Forklift working in logistics warehouse" class="w-full h-32 sm:h-44 lg:h-96 object-cover">
-          </div>
-          <!-- Duplicate Card 3 -->
-          <div
-            class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
-            <img src="/assets/images/low-angle-view-happy-warehouse-workers-communicating-while-working-with-shipment-industrial-storage-compartment.jpg (2).webp"
-              alt="Warehouse staff logistics" class="w-full h-24 sm:h-32 lg:h-72 object-cover">
-          </div>
-        </div>
-
-        <!-- Column 2 (Scrolls Down) -->
-        <div class="flex flex-col gap-3 animate-scroll-down">
-          <!-- Card 4 -->
-          <div
-            class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
-            <img src="/assets/images/two-warehouse-workers-walking-distribution-storage-area-discussing-about-logistics-organization.jpg (1).webp"
-              alt="Logistics cargo dispatch" class="w-full h-24 sm:h-32 lg:h-72 object-cover">
-          </div>
-          <!-- Card 5 -->
-          <div
-            class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
-            <img src="/assets/images/warehouse-worker-writing-down-inventory-report-products-large-storage-area.jpg.webp"
-              alt="Logistics materials supply packing" class="w-full h-32 sm:h-44 lg:h-96 object-cover">
-          </div>
-          <!-- Card 6 -->
-          <div
-            class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
-            <img src="/assets/images/young-man-working-warehouse-with-boxes.jpg.webp"
-              alt="Fulfillment shipping cargo" class="w-full h-28 sm:h-36 lg:h-80 object-cover">
-          </div>
-          <!-- Duplicate Card 4 -->
-          <div
-            class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
-            <img src="/assets/images/two-warehouse-workers-walking-distribution-storage-area-discussing-about-logistics-organization.jpg (1).webp"
-              alt="Logistics cargo dispatch" class="w-full h-24 sm:h-32 lg:h-72 object-cover">
-          </div>
-          <!-- Duplicate Card 5 -->
-          <div
-            class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
-            <img src="/assets/images/warehouse-worker-writing-down-inventory-report-products-large-storage-area.jpg.webp"
-              alt="Logistics materials supply packing" class="w-full h-32 sm:h-44 lg:h-96 object-cover">
-          </div>
-          <!-- Duplicate Card 6 -->
-          <div
-            class="rounded-2xl lg:rounded-3xl overflow-hidden shadow-lg border border-white/40 bg-white/50 backdrop-blur-sm transition-transform duration-300 hover:scale-[1.02]">
-            <img src="/assets/images/young-man-working-warehouse-with-boxes.jpg.webp"
-              alt="Fulfillment shipping cargo" class="w-full h-28 sm:h-36 lg:h-80 object-cover">
-          </div>
-        </div>
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- CLIENT MARQUEE SECTION -->
-   <section class="py-12 bg-white border-y border-gray-100 overflow-hidden relative z-20">
-    <div class="max-w-7xl mx-auto px-4 md:px-8 mb-6 text-center">
-      <p class="text-xs uppercase font-extrabold tracking-widest text-brand-primary/65">
-        Trusted by Global FMCGs & Singapore Enterprise Leaders
-      </p>
-    </div>
-    <div class="marquee-wrapper flex overflow-hidden select-none w-full">
-      <div class="animate-marquee gap-12 flex items-center whitespace-nowrap pr-12">
-        <!-- Slide items (only requested logos) -->
-        <span class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
-          <img src="assets/images/icons8-shopee-100.png" alt="Shopee" class="w-6 h-6 object-contain inline-block mr-1"> Shopee
-        </span>
-        <span class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
-          <img src="assets/images/icons8-lazada-100.png" alt="Lazada" class="w-6 h-6 object-contain inline-block mr-1"> Lazada
-        </span>
-        <span class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
-          <img src="assets/images/icons8-tiktok-100.png" alt="TikTok" class="w-6 h-6 object-contain inline-block mr-1"> TikTok
-        </span>
-        <!-- Duplicates for denser overlap -->
-        <span class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
-          <img src="assets/images/icons8-shopee-100.png" alt="Shopee" class="w-6 h-6 object-contain inline-block mr-1"> Shopee
-        </span>
-        <span class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
-          <img src="assets/images/icons8-lazada-100.png" alt="Lazada" class="w-6 h-6 object-contain inline-block mr-1"> Lazada
-        </span>
-        <span class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
-          <img src="assets/images/icons8-tiktok-100.png" alt="TikTok" class="w-6 h-6 object-contain inline-block mr-1"> TikTok
-        </span>
-      </div>
-      <!-- Duplicate track for seamless infinite scroll (only requested logos) -->
-      <div class="animate-marquee gap-12 flex items-center whitespace-nowrap pr-12" aria-hidden="true">
-        <span class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
-          <img src="assets/images/icons8-shopee-100.png" alt="Shopee" class="w-6 h-6 object-contain inline-block mr-1"> Shopee
-        </span>
-        <span class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
-          <img src="assets/images/icons8-lazada-100.png" alt="Lazada" class="w-6 h-6 object-contain inline-block mr-1"> Lazada
-        </span>
-        <span class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
-          <img src="assets/images/icons8-tiktok-100.png" alt="TikTok" class="w-6 h-6 object-contain inline-block mr-1"> TikTok
-        </span>
-        <!-- Duplicates for denser overlap -->
-        <span class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
-          <img src="/assets/images/icons8-shopee-100.png" alt="Shopee" class="w-6 h-6 object-contain inline-block mr-1"> Shopee
-        </span>
-        <span class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
-          <img src="/assets/images/icons8-lazada-100.png" alt="Lazada" class="w-6 h-6 object-contain inline-block mr-1"> Lazada
-        </span>
-        <span class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
-          <img src="/assets/images/icons8-tiktok-100.png" alt="TikTok" class="w-6 h-6 object-contain inline-block mr-1"> TikTok
-        </span>
-      </div>
-    </div>
-  </section>
-  
-
-  <!-- SECTION 3 — ABOUT US -->
-  <section id="about" class="py-6 lg:py-24 px-0 md:px-8 xl:px-16 bg-white relative overflow-hidden">
-    <!-- Decorative background elements -->
-    <div class="absolute top-0 right-0 w-80 h-80 bg-brand-primary/5 rounded-full blur-[100px] pointer-events-none">
-    </div>
-    <div class="absolute bottom-0 left-0 w-96 h-96 bg-brand-accent/5 rounded-full blur-[120px] pointer-events-none">
-    </div>
-
-    <div class="max-w-7xl mx-auto">
-      <!-- Section Headers -->
-      <div
-        class="flex flex-col lg:flex-row px-4 lg:px-0 items-start lg:items-center justify-between gap-6 mb-16 about-header-trig">
-        <div class="max-w-2xl" data-aos="fade-up">
-          <span class="text-brand-accent font-semibold text-sm uppercase tracking-widest block mb-2 about-badge">Who
-            We Are</span>
-          <h2
-            class="text-xl sm:text-3xl md:text-4xl font-extrabold font-outfit text-brand-primary tracking-tight about-title">
-            About UrbanBridge Logistics
-          </h2>
-        </div>
-        <p class="text-brand-dark/80 text-base md:text-lg max-w-xl font-normal leading-relaxed border-l-4 border-brand-accent pl-6 about-desc"
-          data-aos="fade-up" data-aos-delay="100">
-          UrbanBridge Logistics provides end-to-end warehousing and logistics support across Singapore, helping
-          businesses optimize storage, fulfillment, manpower, and supply chain operations.
+    <!-- CLIENT MARQUEE SECTION -->
+    <section class="py-12 bg-white border-y border-gray-100 overflow-hidden relative z-20">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 mb-6 text-center">
+        <p class="text-xs uppercase font-extrabold tracking-widest text-brand-primary/65">
+          Trusted by Global FMCGs & Singapore Enterprise Leaders
         </p>
       </div>
-
-      <!-- Features Swiper Container -->
-      <div class="swiper features-swiper w-full pb-6 lg:pb-0" data-aos="fade-up" data-aos-delay="100">
-        <!-- Swiper Wrapper -->
-        <div class="swiper-wrapper features-grid-trig">
-          <!-- Feature 1 -->
-          <div class="swiper-slide h-auto">
-            <div
-              class="bg-brand-bg rounded-custom p-8 border border-gray-100 hover:border-brand-primary/20 shadow-premium hover:shadow-premium-hover transition-all duration-500 group flex flex-col gap-4 about-card h-full">
-              <div
-                class="w-14 h-14 bg-brand-primary rounded-2xl flex items-center justify-center text-white transition-all duration-500 group-hover:bg-brand-accent group-hover:scale-110 shadow-md group-hover:shadow-brand-accent/20">
-                <i data-lucide="shield" class="w-6 h-6 stroke-[2]"></i>
-              </div>
-              <h3 class="text-lg font-bold font-outfit text-brand-primary mt-2">Reliable Operations</h3>
-              <p class="text-sm text-brand-dark/70 leading-relaxed">
-                Strict SOP implementation, live monitoring, and quality assurances guarantee mistake-free container
-                handling.
-              </p>
-            </div>
-          </div>
-
-          <!-- Feature 2 -->
-          <div class="swiper-slide h-auto">
-            <div
-              class="bg-brand-bg rounded-custom p-8 border border-gray-100 hover:border-brand-primary/20 shadow-premium hover:shadow-premium-hover transition-all duration-500 group flex flex-col gap-4 about-card h-full">
-              <div
-                class="w-14 h-14 bg-brand-primary rounded-2xl flex items-center justify-center text-white transition-all duration-500 group-hover:bg-brand-accent group-hover:scale-110 shadow-md group-hover:shadow-brand-accent/20">
-                <i data-lucide="database" class="w-6 h-6 stroke-[2]"></i>
-              </div>
-              <h3 class="text-lg font-bold font-outfit text-brand-primary mt-2">Flexible Storage</h3>
-              <p class="text-sm text-brand-dark/70 leading-relaxed">
-                Short-term bulk storage or long-term pallet allocations. Pay only for the space you occupy.
-              </p>
-            </div>
-          </div>
-
-          <!-- Feature 3 -->
-          <div class="swiper-slide h-auto">
-            <div
-              class="bg-brand-bg rounded-custom p-8 border border-gray-100 hover:border-brand-primary/20 shadow-premium hover:shadow-premium-hover transition-all duration-500 group flex flex-col gap-4 about-card h-full">
-              <div
-                class="w-14 h-14 bg-brand-primary rounded-2xl flex items-center justify-center text-white transition-all duration-500 group-hover:bg-brand-accent group-hover:scale-110 shadow-md group-hover:shadow-brand-accent/20">
-                <i data-lucide="users-2" class="w-6 h-6 stroke-[2]"></i>
-              </div>
-              <h3 class="text-lg font-bold font-outfit text-brand-primary mt-2">Skilled Workforce</h3>
-              <p class="text-sm text-brand-dark/70 leading-relaxed">
-                Forklift operators, stackers, packers, and supervisors trained to handle cargo with premium safety
-                standards.
-              </p>
-            </div>
-          </div>
-
-          <!-- Feature 4 -->
-          <div class="swiper-slide h-auto">
-            <div
-              class="bg-brand-bg rounded-custom p-8 border border-gray-100 hover:border-brand-primary/20 shadow-premium hover:shadow-premium-hover transition-all duration-500 group flex flex-col gap-4 about-card h-full">
-              <div
-                class="w-14 h-14 bg-brand-primary rounded-2xl flex items-center justify-center text-white transition-all duration-500 group-hover:bg-brand-accent group-hover:scale-110 shadow-md group-hover:shadow-brand-accent/20">
-                <i data-lucide="zap" class="w-6 h-6 stroke-[2]"></i>
-              </div>
-              <h3 class="text-lg font-bold font-outfit text-brand-primary mt-2">Fast Deployment</h3>
-              <p class="text-sm text-brand-dark/70 leading-relaxed">
-                Responsive management allowing quick scale-up of labor or logistics power within 24 hours of request.
-              </p>
-            </div>
-          </div>
+      <div class="marquee-wrapper flex overflow-hidden select-none w-full">
+        <div class="animate-marquee gap-12 flex items-center whitespace-nowrap pr-12">
+          <!-- Slide items (only requested logos) -->
+          <span
+            class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
+            <img src="assets/images/icons8-shopee-100.png" alt="Shopee"
+              class="w-6 h-6 object-contain inline-block mr-1"> Shopee
+          </span>
+          <span
+            class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
+            <img src="assets/images/icons8-lazada-100.png" alt="Lazada"
+              class="w-6 h-6 object-contain inline-block mr-1"> Lazada
+          </span>
+          <span
+            class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
+            <img src="assets/images/icons8-tiktok-100.png" alt="TikTok"
+              class="w-6 h-6 object-contain inline-block mr-1"> TikTok
+          </span>
+          <!-- Duplicates for denser overlap -->
+          <span
+            class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
+            <img src="assets/images/icons8-shopee-100.png" alt="Shopee"
+              class="w-6 h-6 object-contain inline-block mr-1"> Shopee
+          </span>
+          <span
+            class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
+            <img src="assets/images/icons8-lazada-100.png" alt="Lazada"
+              class="w-6 h-6 object-contain inline-block mr-1"> Lazada
+          </span>
+          <span
+            class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
+            <img src="assets/images/icons8-tiktok-100.png" alt="TikTok"
+              class="w-6 h-6 object-contain inline-block mr-1"> TikTok
+          </span>
+        </div>
+        <!-- Duplicate track for seamless infinite scroll (only requested logos) -->
+        <div class="animate-marquee gap-12 flex items-center whitespace-nowrap pr-12" aria-hidden="true">
+          <span
+            class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
+            <img src="assets/images/icons8-shopee-100.png" alt="Shopee"
+              class="w-6 h-6 object-contain inline-block mr-1"> Shopee
+          </span>
+          <span
+            class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
+            <img src="assets/images/icons8-lazada-100.png" alt="Lazada"
+              class="w-6 h-6 object-contain inline-block mr-1"> Lazada
+          </span>
+          <span
+            class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
+            <img src="assets/images/icons8-tiktok-100.png" alt="TikTok"
+              class="w-6 h-6 object-contain inline-block mr-1"> TikTok
+          </span>
+          <!-- Duplicates for denser overlap -->
+          <span
+            class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
+            <img src="/assets/images/icons8-shopee-100.png" alt="Shopee"
+              class="w-6 h-6 object-contain inline-block mr-1"> Shopee
+          </span>
+          <span
+            class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
+            <img src="/assets/images/icons8-lazada-100.png" alt="Lazada"
+              class="w-6 h-6 object-contain inline-block mr-1"> Lazada
+          </span>
+          <span
+            class="text-xl md:text-2xl font-black font-outfit text-gray-300 hover:text-brand-primary transition-colors duration-300 tracking-wider flex items-center gap-2 select-none cursor-pointer">
+            <img src="/assets/images/icons8-tiktok-100.png" alt="TikTok"
+              class="w-6 h-6 object-contain inline-block mr-1"> TikTok
+          </span>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SECTION 4 — SERVICES -->
-  <section id="services" class="py-6 lg:py-24 px-0 md:px-8 xl:px-16 bg-brand-bg relative overflow-hidden">
-    <div class="max-w-7xl mx-auto">
 
-      <!-- Section Headers -->
-      <div class="text-center max-w-2xl mx-auto mb-16  px-4 services-header-trig" data-aos="fade-up">
-        <span class="text-brand-accent font-semibold text-sm uppercase tracking-widest block mb-2 services-badge">Our
-          Competencies</span>
-        <h2
-          class="text-2xl sm:text-3xl md:text-4xl font-extrabold font-outfit text-brand-primary tracking-tight services-title">
-          Tailored Warehousing Services
-        </h2>
-        <div class="w-16 h-1 bg-brand-accent mx-auto mt-4 rounded-full services-divider"></div>
+    <!-- SECTION 3 — ABOUT US -->
+    <section id="about" class="py-6 lg:py-24 px-0 md:px-8 xl:px-16 bg-white relative overflow-hidden">
+      <!-- Decorative background elements -->
+      <div class="absolute top-0 right-0 w-80 h-80 bg-brand-primary/5 rounded-full blur-[100px] pointer-events-none">
+      </div>
+      <div class="absolute bottom-0 left-0 w-96 h-96 bg-brand-accent/5 rounded-full blur-[120px] pointer-events-none">
       </div>
 
-      <!-- Services Swiper Container -->
-      <div class="swiper services-swiper w-full pb-6 lg:pb-0 lg:overflow-visible" data-aos="fade-up" data-aos-delay="100">
-        <!-- Swiper Wrapper -->
-        <div class="swiper-wrapper services-grid-trig lg:grid lg:grid-cols-3 lg:gap-8 lg:w-full lg:h-auto lg:transform-none">
-
-          <!-- Service 1 -->
-          <div class="swiper-slide h-auto">
-            <div
-              class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
-              <div>
-                <div
-                  class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
-                  <i data-lucide="arrow-down-circle"
-                    class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
-                </div>
-                <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">1. Loading & Unloading</h3>
-                <ul class="space-y-3 text-sm text-brand-dark/80">
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Container unloading (20ft & 40ft)
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Palletized & loose cargo handling
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Cross-docking & inventory transfer
-                  </li>
-                </ul>
-              </div>
-              <button onclick="openQuoteModal()"
-                class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
-                Book Service
-                <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Service 2 -->
-          <div class="swiper-slide h-auto">
-            <div
-              class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
-              <div>
-                <div
-                  class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
-                  <i data-lucide="warehouse"
-                    class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
-                </div>
-                <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">2. Storage Solutions</h3>
-                <ul class="space-y-3 text-sm text-brand-dark/80">
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Short-term & long-term storage
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Flexible pallet storage options
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Real-time inventory management
-                  </li>
-                </ul>
-              </div>
-              <button onclick="openQuoteModal()"
-                class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
-                Book Service
-                <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Service 3 -->
-          <div class="swiper-slide h-auto">
-            <div
-              class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
-              <div>
-                <div
-                  class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
-                  <i data-lucide="box"
-                    class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
-                </div>
-                <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">3. Packing Services</h3>
-                <ul class="space-y-3 text-sm text-brand-dark/80">
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Custom packing & repacking
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Barcoding, labeling, & tagging
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Quality assurance checking
-                  </li>
-                </ul>
-              </div>
-              <button onclick="openQuoteModal()"
-                class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
-                Book Service
-                <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Service 4 -->
-          <div class="swiper-slide h-auto">
-            <div
-              class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
-              <div>
-                <div
-                  class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
-                  <i data-lucide="shopping-bag"
-                    class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
-                </div>
-                <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">4. Fulfillment Services</h3>
-                <ul class="space-y-3 text-sm text-brand-dark/80">
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Pick & Pack for B2B & B2C
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    E-commerce order integration
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Dispatch sorting & preparation
-                  </li>
-                </ul>
-              </div>
-              <button onclick="openQuoteModal()"
-                class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
-                Book Service
-                <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Service 5 -->
-          <div class="swiper-slide h-auto">
-            <div
-              class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
-              <div>
-                <div
-                  class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
-                  <i data-lucide="package-open"
-                    class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
-                </div>
-                <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">5. Materials Supply</h3>
-                <ul class="space-y-2 text-xs text-brand-dark/80 columns-2 gap-4">
-                  <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
-                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Shrink Wrap
-                  </li>
-                  <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
-                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Stretch Film
-                  </li>
-                  <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
-                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Packing Tape
-                  </li>
-                  <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
-                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Bubble Wrap
-                  </li>
-                  <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
-                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Carton Boxes
-                  </li>
-                  <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
-                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Pallets
-                  </li>
-                  <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
-                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Strapping
-                  </li>
-                  <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
-                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Labels
-                  </li>
-                </ul>
-              </div>
-              <button onclick="openQuoteModal()"
-                class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
-                Request Materials
-                <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Service 6 -->
-          <div class="swiper-slide h-auto">
-            <div
-              class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
-              <div>
-                <div
-                  class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
-                  <i data-lucide="users"
-                    class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
-                </div>
-                <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">6. Project Warehouse Coordinator</h3>
-                <ul class="space-y-3 text-sm text-brand-dark/80">
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Experienced pickers & packers
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Certified Forklift Operators
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Warehouse assistants & supervisors
-                  </li>
-                </ul>
-              </div>
-              <button onclick="openQuoteModal()"
-                class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
-                Hire Staff
-                <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Service 7 -->
-          <div class="swiper-slide h-auto desktop-hidden-service lg:hidden">
-            <div
-              class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
-              <div>
-                <div
-                  class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
-                  <i data-lucide="rotate-ccw"
-                    class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
-                </div>
-                <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">7. Reverse Logistics & Returns</h3>
-                <ul class="space-y-3 text-sm text-brand-dark/80">
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Inspection & condition grading
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Restocking & repacking services
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Sustainable disposal & liquidation
-                  </li>
-                </ul>
-              </div>
-              <button onclick="openQuoteModal()"
-                class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
-                Book Service
-                <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Service 8 -->
-          <div class="swiper-slide h-auto desktop-hidden-service lg:hidden">
-            <div
-              class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
-              <div>
-                <div
-                  class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
-                  <i data-lucide="layers"
-                    class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
-                </div>
-                <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">8. Kitting & Value-Added Services</h3>
-                <ul class="space-y-3 text-sm text-brand-dark/80">
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Multi-pack & bundle assembly
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Custom gift wrapping & packaging
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Specialty inserts & barcode labeling
-                  </li>
-                </ul>
-              </div>
-              <button onclick="openQuoteModal()"
-                class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
-                Book Service
-                <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Service 9 -->
-          <div class="swiper-slide h-auto desktop-hidden-service lg:hidden">
-            <div
-              class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
-              <div>
-                <div
-                  class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
-                  <i data-lucide="clipboard-check"
-                    class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
-                </div>
-                <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">9. Inventory Auditing & Cycle Counting</h3>
-                <ul class="space-y-3 text-sm text-brand-dark/80">
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Structured cycle counting schedules
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Real-time stock discrepancy reports
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    ABC classification & space optimization
-                  </li>
-                </ul>
-              </div>
-              <button onclick="openQuoteModal()"
-                class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
-                Book Service
-                <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Service 10 -->
-          <div class="swiper-slide h-auto desktop-hidden-service lg:hidden">
-            <div
-              class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
-              <div>
-                <div
-                  class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
-                  <i data-lucide="truck"
-                    class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
-                </div>
-                <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">10. Last-Mile & Distribution</h3>
-                <ul class="space-y-3 text-sm text-brand-dark/80">
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Multi-carrier shipping coordination
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Local same-day & next-day delivery
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    GPS tracking & digital proof of delivery
-                  </li>
-                </ul>
-              </div>
-              <button onclick="openQuoteModal()"
-                class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
-                Book Service
-                <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Service 11 -->
-          <div class="swiper-slide h-auto desktop-hidden-service lg:hidden">
-            <div
-              class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
-              <div>
-                <div
-                  class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
-                  <i data-lucide="snowflake"
-                    class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
-                </div>
-                <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">11. Climate-Controlled Storage</h3>
-                <ul class="space-y-3 text-sm text-brand-dark/80">
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Constant temperature & humidity monitoring
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Advanced security & restricted access
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Ideal for high-value tech, pharma & cosmetics
-                  </li>
-                </ul>
-              </div>
-              <button onclick="openQuoteModal()"
-                class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
-                Book Service
-                <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Service 12 -->
-          <div class="swiper-slide h-auto desktop-hidden-service lg:hidden">
-            <div
-              class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
-              <div>
-                <div
-                  class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
-                  <i data-lucide="bar-chart-3"
-                    class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
-                </div>
-                <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">12. Supply Chain Optimization</h3>
-                <ul class="space-y-3 text-sm text-brand-dark/80">
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Warehouse layout & flow optimization
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Order cycle time & workflow audits
-                  </li>
-                  <li class="flex items-center gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
-                    Automated KPI performance reporting
-                  </li>
-                </ul>
-              </div>
-              <button onclick="openQuoteModal()"
-                class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
-                Book Service
-                <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
-              </button>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- See More/Less Button for Desktop -->
-      <div class="text-center mt-8 hidden lg:block" id="see-more-container">
-        <button id="services-see-more-btn"
-          class="inline-flex items-center justify-center bg-white hover:bg-brand-primary/5 border border-brand-primary/45 text-brand-primary px-5 py-2.5 rounded-full font-bold uppercase tracking-wider text-[11px] transition-all duration-300 hover:border-brand-primary focus:outline-none group">
-          <span id="see-more-text">See More Services</span>
-          <i id="see-more-icon" data-lucide="chevron-down" class="w-3.5 h-3.5 ml-1.5 transition-transform duration-300"></i>
-        </button>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- SECTION 5 — WHY CHOOSE US -->
-  <section id="why-choose-us" class="py-6 lg:py-24 px-4 md:px-8 xl:px-16 bg-white relative overflow-hidden">
-    <div class="max-w-7xl mx-auto">
-
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
-        <!-- Left Side: Interactive image container -->
-        <div class="lg:col-span-5 order-2 lg:order-1 relative why-img-trig">
-          <div class="absolute -top-6 -left-6 w-32 h-32 bg-brand-accent/25 rounded-full blur-2xl z-0"></div>
-          <div class="absolute -bottom-6 -right-6 w-48 h-48 bg-brand-primary/10 rounded-full blur-3xl z-0"></div>
-
-          <div
-            class="relative z-10 rounded-premium h-full overflow-hidden shadow-2xl border-4 border-white why-img-card"
-            data-aos="zoom-in" data-aos-duration="1000">
-            <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=1200&auto=format&fit=crop"
-              alt="Premium logistics warehousing Singapore"
-              class="w-full h-full object-cover object-left min-h-[350px] lg:min-h-[650px]">
-            <!-- Embedded statistics badge -->
-            <div
-              class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 glass-card p-4 sm:p-6 rounded-2xl flex items-center justify-between border border-white/40 shadow-xl">
-              <div>
-                <p class="text-xs uppercase font-bold tracking-wider text-brand-primary">Response Rate</p>
-                <p class="text-3xl font-extrabold font-outfit text-brand-primary mt-1">Fast Response</p>
-              </div>
-              <div class="w-12 h-12 bg-brand-accent rounded-full flex items-center justify-center text-brand-dark">
-                <i data-lucide="clock" class="w-6 h-6"></i>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Side: Content & Features Grid -->
-        <div class="lg:col-span-7 order-1 lg:order-2 flex flex-col gap-6 why-content-trig" data-aos="fade-up">
-          <div>
-            <span class="text-brand-accent font-semibold text-sm uppercase tracking-widest block mb-2 why-badge">Why
-              Work With Us</span>
-            <h2 class="text-3xl md:text-4xl font-extrabold font-outfit text-brand-primary tracking-tight why-title">
-              Why Businesses Choose UrbanBridge
+      <div class="max-w-7xl mx-auto">
+        <!-- Section Headers -->
+        <div
+          class="flex flex-col lg:flex-row px-4 lg:px-0 items-start lg:items-center justify-between gap-6 mb-16 about-header-trig">
+          <div class="max-w-2xl" data-aos="fade-up">
+            <span class="text-brand-accent font-semibold text-sm uppercase tracking-widest block mb-2 about-badge">Who
+              We Are</span>
+            <h2
+              class="text-xl sm:text-3xl md:text-4xl font-extrabold font-outfit text-brand-primary tracking-tight about-title">
+              About UrbanBridge Logistics
             </h2>
           </div>
-          <p class="text-brand-dark/70 text-sm md:text-base leading-relaxed why-desc">
-            We understand that warehousing is more than storage. It's about speed, responsiveness, and flexibility. Our
-            operations in Singapore deliver unmatched reliability to support your enterprise growth.
+          <p class="text-brand-dark/80 text-base md:text-lg max-w-xl font-normal leading-relaxed border-l-4 border-brand-accent pl-6 about-desc"
+            data-aos="fade-up" data-aos-delay="100">
+            UrbanBridge Logistics provides end-to-end warehousing and logistics support across Singapore, helping
+            businesses optimize storage, fulfillment, manpower, and supply chain operations.
           </p>
+        </div>
 
-          <!-- The 8 Feature Badges Grid -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4 why-grid">
-
+        <!-- Features Swiper Container -->
+        <div class="swiper features-swiper w-full pb-6 lg:pb-0" data-aos="fade-up" data-aos-delay="100">
+          <!-- Swiper Wrapper -->
+          <div class="swiper-wrapper features-grid-trig">
             <!-- Feature 1 -->
-            <div
-              class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
-              data-aos="fade-up" data-aos-delay="50">
+            <div class="swiper-slide h-auto">
               <div
-                class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
-                <i data-lucide="layout" class="w-5 h-5"></i>
-              </div>
-              <div>
-                <h4 class="font-bold text-sm text-brand-primary">Flexible Warehousing</h4>
+                class="bg-brand-bg rounded-custom p-8 border border-gray-100 hover:border-brand-primary/20 shadow-premium hover:shadow-premium-hover transition-all duration-500 group flex flex-col gap-4 about-card h-full">
+                <div
+                  class="w-14 h-14 bg-brand-primary rounded-2xl flex items-center justify-center text-white transition-all duration-500 group-hover:bg-brand-accent group-hover:scale-110 shadow-md group-hover:shadow-brand-accent/20">
+                  <i data-lucide="shield" class="w-6 h-6 stroke-[2]"></i>
+                </div>
+                <h3 class="text-lg font-bold font-outfit text-brand-primary mt-2">Reliable Operations</h3>
+                <p class="text-sm text-brand-dark/70 leading-relaxed">
+                  Strict SOP implementation, live monitoring, and quality assurances guarantee mistake-free container
+                  handling.
+                </p>
               </div>
             </div>
 
             <!-- Feature 2 -->
-            <div
-              class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
-              data-aos="fade-up" data-aos-delay="100">
+            <div class="swiper-slide h-auto">
               <div
-                class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
-                <i data-lucide="dollar-sign" class="w-5 h-5"></i>
-              </div>
-              <div>
-                <h4 class="font-bold text-sm text-brand-primary">Cost Effective</h4>
+                class="bg-brand-bg rounded-custom p-8 border border-gray-100 hover:border-brand-primary/20 shadow-premium hover:shadow-premium-hover transition-all duration-500 group flex flex-col gap-4 about-card h-full">
+                <div
+                  class="w-14 h-14 bg-brand-primary rounded-2xl flex items-center justify-center text-white transition-all duration-500 group-hover:bg-brand-accent group-hover:scale-110 shadow-md group-hover:shadow-brand-accent/20">
+                  <i data-lucide="database" class="w-6 h-6 stroke-[2]"></i>
+                </div>
+                <h3 class="text-lg font-bold font-outfit text-brand-primary mt-2">Flexible Storage</h3>
+                <p class="text-sm text-brand-dark/70 leading-relaxed">
+                  Short-term bulk storage or long-term pallet allocations. Pay only for the space you occupy.
+                </p>
               </div>
             </div>
 
             <!-- Feature 3 -->
-            <div
-              class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
-              data-aos="fade-up" data-aos-delay="150">
+            <div class="swiper-slide h-auto">
               <div
-                class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
-                <i data-lucide="graduation-cap" class="w-5 h-5"></i>
-              </div>
-              <div>
-                <h4 class="font-bold text-sm text-brand-primary">Trained Personnel</h4>
+                class="bg-brand-bg rounded-custom p-8 border border-gray-100 hover:border-brand-primary/20 shadow-premium hover:shadow-premium-hover transition-all duration-500 group flex flex-col gap-4 about-card h-full">
+                <div
+                  class="w-14 h-14 bg-brand-primary rounded-2xl flex items-center justify-center text-white transition-all duration-500 group-hover:bg-brand-accent group-hover:scale-110 shadow-md group-hover:shadow-brand-accent/20">
+                  <i data-lucide="users-2" class="w-6 h-6 stroke-[2]"></i>
+                </div>
+                <h3 class="text-lg font-bold font-outfit text-brand-primary mt-2">Skilled Workforce</h3>
+                <p class="text-sm text-brand-dark/70 leading-relaxed">
+                  Forklift operators, stackers, packers, and supervisors trained to handle cargo with premium safety
+                  standards.
+                </p>
               </div>
             </div>
 
             <!-- Feature 4 -->
-            <div
-              class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
-              data-aos="fade-up" data-aos-delay="200">
+            <div class="swiper-slide h-auto">
               <div
-                class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
-                <i data-lucide="send" class="w-5 h-5"></i>
-              </div>
-              <div>
-                <h4 class="font-bold text-sm text-brand-primary">Fast Deployment</h4>
+                class="bg-brand-bg rounded-custom p-8 border border-gray-100 hover:border-brand-primary/20 shadow-premium hover:shadow-premium-hover transition-all duration-500 group flex flex-col gap-4 about-card h-full">
+                <div
+                  class="w-14 h-14 bg-brand-primary rounded-2xl flex items-center justify-center text-white transition-all duration-500 group-hover:bg-brand-accent group-hover:scale-110 shadow-md group-hover:shadow-brand-accent/20">
+                  <i data-lucide="zap" class="w-6 h-6 stroke-[2]"></i>
+                </div>
+                <h3 class="text-lg font-bold font-outfit text-brand-primary mt-2">Fast Deployment</h3>
+                <p class="text-sm text-brand-dark/70 leading-relaxed">
+                  Responsive management allowing quick scale-up of labor or logistics power within 24 hours of request.
+                </p>
               </div>
             </div>
-
-            <!-- Feature 5 -->
-            <div
-              class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
-              data-aos="fade-up" data-aos-delay="250">
-              <div
-                class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
-                <i data-lucide="lock" class="w-5 h-5"></i>
-              </div>
-              <div>
-                <h4 class="font-bold text-sm text-brand-primary">Secure Inventory</h4>
-              </div>
-            </div>
-
-            <!-- Feature 6 -->
-            <div
-              class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
-              data-aos="fade-up" data-aos-delay="300">
-              <div
-                class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
-                <i data-lucide="trending-up" class="w-5 h-5"></i>
-              </div>
-              <div>
-                <h4 class="font-bold text-sm text-brand-primary">Scalable Solutions</h4>
-              </div>
-            </div>
-
-            <!-- Feature 7 -->
-            <div
-              class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
-              data-aos="fade-up" data-aos-delay="350">
-              <div
-                class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
-                <i data-lucide="check-square" class="w-5 h-5"></i>
-              </div>
-              <div>
-                <h4 class="font-bold text-sm text-brand-primary">Reliable Fulfillment</h4>
-              </div>
-            </div>
-
-            <!-- Feature 8 -->
-            <div
-              class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
-              data-aos="fade-up" data-aos-delay="400">
-              <div
-                class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
-                <i data-lucide="phone-call" class="w-5 h-5"></i>
-              </div>
-              <div>
-                <h4 class="font-bold text-sm text-brand-primary">Dedicated Support</h4>
-              </div>
-            </div>
-
           </div>
         </div>
       </div>
+    </section>
 
-    </div>
-  </section>
+    <!-- SECTION 4 — SERVICES -->
+    <section id="services" class="py-6 lg:py-24 px-0 md:px-8 xl:px-16 bg-brand-bg relative overflow-hidden">
+      <div class="max-w-7xl mx-auto">
 
-  <!-- SECTION 6 — INDUSTRIES WE SERVE -->
-  <section id="industries" class="py-6 lg:py-24 px-4 md:px-8 xl:px-16 bg-brand-bg overflow-hidden relative">
-    <!-- Ambient light background overlay -->
-    <div class="absolute -right-40 -top-40 w-96 h-96 bg-brand-accent/5 rounded-full blur-[100px] pointer-events-none">
-    </div>
+        <!-- Section Headers -->
+        <div class="text-center max-w-2xl mx-auto mb-16  px-4 services-header-trig" data-aos="fade-up">
+          <span class="text-brand-accent font-semibold text-sm uppercase tracking-widest block mb-2 services-badge">Our
+            Competencies</span>
+          <h2
+            class="text-2xl sm:text-3xl md:text-4xl font-extrabold font-outfit text-brand-primary tracking-tight services-title">
+            Tailored Warehousing Services
+          </h2>
+          <div class="w-16 h-1 bg-brand-accent mx-auto mt-4 rounded-full services-divider"></div>
+        </div>
 
-    <div class="max-w-7xl mx-auto">
+        <!-- Services Swiper Container -->
+        <div class="swiper services-swiper w-full pb-6 lg:pb-0 lg:overflow-visible" data-aos="fade-up"
+          data-aos-delay="100">
+          <!-- Swiper Wrapper -->
+          <div
+            class="swiper-wrapper services-grid-trig lg:grid lg:grid-cols-3 lg:gap-8 lg:w-full lg:h-auto lg:transform-none">
 
-      <!-- Section Headers -->
-      <div class="text-center max-w-2xl mx-auto mb-16 ind-header-trig" data-aos="fade-up">
-        <span class="text-brand-accent font-semibold text-sm uppercase tracking-widest block mb-2 ind-badge">Market
-          Segments</span>
-        <h2 class="text-3xl md:text-4xl font-extrabold font-outfit text-brand-primary tracking-tight ind-title">
-          Industries We Serve
-        </h2>
-        <div class="w-16 h-1 bg-brand-accent mx-auto mt-4 rounded-full ind-divider"></div>
+            <!-- Service 1 -->
+            <div class="swiper-slide h-auto">
+              <div
+                class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
+                <div>
+                  <div
+                    class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
+                    <i data-lucide="arrow-down-circle"
+                      class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
+                  </div>
+                  <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">1. Loading & Unloading</h3>
+                  <ul class="space-y-3 text-sm text-brand-dark/80">
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Container unloading (20ft & 40ft)
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Palletized & loose cargo handling
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Cross-docking & inventory transfer
+                    </li>
+                  </ul>
+                </div>
+                <button onclick="openQuoteModal()"
+                  class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
+                  Book Service
+                  <i data-lucide="arrow-right"
+                    class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="swiper-slide h-auto">
+              <div
+                class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
+                <div>
+                  <div
+                    class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
+                    <i data-lucide="warehouse"
+                      class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
+                  </div>
+                  <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">2. Storage Solutions</h3>
+                  <ul class="space-y-3 text-sm text-brand-dark/80">
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Short-term & long-term storage
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Flexible pallet storage options
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Real-time inventory management
+                    </li>
+                  </ul>
+                </div>
+                <button onclick="openQuoteModal()"
+                  class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
+                  Book Service
+                  <i data-lucide="arrow-right"
+                    class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="swiper-slide h-auto">
+              <div
+                class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
+                <div>
+                  <div
+                    class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
+                    <i data-lucide="box"
+                      class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
+                  </div>
+                  <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">3. Packing Services</h3>
+                  <ul class="space-y-3 text-sm text-brand-dark/80">
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Custom packing & repacking
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Barcoding, labeling, & tagging
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Quality assurance checking
+                    </li>
+                  </ul>
+                </div>
+                <button onclick="openQuoteModal()"
+                  class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
+                  Book Service
+                  <i data-lucide="arrow-right"
+                    class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="swiper-slide h-auto">
+              <div
+                class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
+                <div>
+                  <div
+                    class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
+                    <i data-lucide="shopping-bag"
+                      class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
+                  </div>
+                  <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">4. Fulfillment Services</h3>
+                  <ul class="space-y-3 text-sm text-brand-dark/80">
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Pick & Pack for B2B & B2C
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      E-commerce order integration
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Dispatch sorting & preparation
+                    </li>
+                  </ul>
+                </div>
+                <button onclick="openQuoteModal()"
+                  class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
+                  Book Service
+                  <i data-lucide="arrow-right"
+                    class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="swiper-slide h-auto">
+              <div
+                class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
+                <div>
+                  <div
+                    class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
+                    <i data-lucide="package-open"
+                      class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
+                  </div>
+                  <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">5. Materials Supply</h3>
+                  <ul class="space-y-2 text-xs text-brand-dark/80 columns-2 gap-4">
+                    <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Shrink Wrap
+                    </li>
+                    <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Stretch Film
+                    </li>
+                    <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Packing Tape
+                    </li>
+                    <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Bubble Wrap
+                    </li>
+                    <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Carton Boxes
+                    </li>
+                    <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Pallets
+                    </li>
+                    <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Strapping
+                    </li>
+                    <li class="flex items-center gap-1.5 break-inside-avoid mb-2">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-accent shrink-0"></i> Labels
+                    </li>
+                  </ul>
+                </div>
+                <button onclick="openQuoteModal()"
+                  class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
+                  Request Materials
+                  <i data-lucide="arrow-right"
+                    class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="swiper-slide h-auto">
+              <div
+                class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
+                <div>
+                  <div
+                    class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
+                    <i data-lucide="users"
+                      class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
+                  </div>
+                  <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">6. Project Warehouse Coordinator
+                  </h3>
+                  <ul class="space-y-3 text-sm text-brand-dark/80">
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Experienced pickers & packers
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Certified Forklift Operators
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Warehouse assistants & supervisors
+                    </li>
+                  </ul>
+                </div>
+                <button onclick="openQuoteModal()"
+                  class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
+                  Hire Staff
+                  <i data-lucide="arrow-right"
+                    class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Service 7 -->
+            <div class="swiper-slide h-auto desktop-hidden-service lg:hidden">
+              <div
+                class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
+                <div>
+                  <div
+                    class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
+                    <i data-lucide="rotate-ccw"
+                      class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
+                  </div>
+                  <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">7. Reverse Logistics & Returns</h3>
+                  <ul class="space-y-3 text-sm text-brand-dark/80">
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Inspection & condition grading
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Restocking & repacking services
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Sustainable disposal & liquidation
+                    </li>
+                  </ul>
+                </div>
+                <button onclick="openQuoteModal()"
+                  class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
+                  Book Service
+                  <i data-lucide="arrow-right"
+                    class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Service 8 -->
+            <div class="swiper-slide h-auto desktop-hidden-service lg:hidden">
+              <div
+                class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
+                <div>
+                  <div
+                    class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
+                    <i data-lucide="layers"
+                      class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
+                  </div>
+                  <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">8. Kitting & Value-Added Services
+                  </h3>
+                  <ul class="space-y-3 text-sm text-brand-dark/80">
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Multi-pack & bundle assembly
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Custom gift wrapping & packaging
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Specialty inserts & barcode labeling
+                    </li>
+                  </ul>
+                </div>
+                <button onclick="openQuoteModal()"
+                  class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
+                  Book Service
+                  <i data-lucide="arrow-right"
+                    class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Service 9 -->
+            <div class="swiper-slide h-auto desktop-hidden-service lg:hidden">
+              <div
+                class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
+                <div>
+                  <div
+                    class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
+                    <i data-lucide="clipboard-check"
+                      class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
+                  </div>
+                  <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">9. Inventory Auditing & Cycle
+                    Counting</h3>
+                  <ul class="space-y-3 text-sm text-brand-dark/80">
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Structured cycle counting schedules
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Real-time stock discrepancy reports
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      ABC classification & space optimization
+                    </li>
+                  </ul>
+                </div>
+                <button onclick="openQuoteModal()"
+                  class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
+                  Book Service
+                  <i data-lucide="arrow-right"
+                    class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Service 10 -->
+            <div class="swiper-slide h-auto desktop-hidden-service lg:hidden">
+              <div
+                class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
+                <div>
+                  <div
+                    class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
+                    <i data-lucide="truck"
+                      class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
+                  </div>
+                  <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">10. Last-Mile & Distribution</h3>
+                  <ul class="space-y-3 text-sm text-brand-dark/80">
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Multi-carrier shipping coordination
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Local same-day & next-day delivery
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      GPS tracking & digital proof of delivery
+                    </li>
+                  </ul>
+                </div>
+                <button onclick="openQuoteModal()"
+                  class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
+                  Book Service
+                  <i data-lucide="arrow-right"
+                    class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Service 11 -->
+            <div class="swiper-slide h-auto desktop-hidden-service lg:hidden">
+              <div
+                class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
+                <div>
+                  <div
+                    class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
+                    <i data-lucide="snowflake"
+                      class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
+                  </div>
+                  <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">11. Climate-Controlled Storage</h3>
+                  <ul class="space-y-3 text-sm text-brand-dark/80">
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Constant temperature & humidity monitoring
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Advanced security & restricted access
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Ideal for high-value tech, pharma & cosmetics
+                    </li>
+                  </ul>
+                </div>
+                <button onclick="openQuoteModal()"
+                  class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
+                  Book Service
+                  <i data-lucide="arrow-right"
+                    class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Service 12 -->
+            <div class="swiper-slide h-auto desktop-hidden-service lg:hidden">
+              <div
+                class="bg-white rounded-premium border border-gray-100 hover:border-brand-accent shadow-premium hover:shadow-premium-hover transition-all duration-500 p-8 flex flex-col justify-between group service-card h-full">
+                <div>
+                  <div
+                    class="w-14 h-14 bg-brand-primary/10 rounded-2xl flex items-center justify-center text-brand-primary mb-6 transition-all duration-500 group-hover:bg-brand-primary group-hover:text-white service-icon-container">
+                    <i data-lucide="bar-chart-3"
+                      class="w-7 h-7 service-icon transition-transform duration-500 group-hover:rotate-180"></i>
+                  </div>
+                  <h3 class="text-xl font-bold font-outfit text-brand-primary mb-4">12. Supply Chain Optimization</h3>
+                  <ul class="space-y-3 text-sm text-brand-dark/80">
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Warehouse layout & flow optimization
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Order cycle time & workflow audits
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i>
+                      Automated KPI performance reporting
+                    </li>
+                  </ul>
+                </div>
+                <button onclick="openQuoteModal()"
+                  class="inline-flex items-center text-xs font-bold font-outfit uppercase tracking-wider text-brand-primary group-hover:text-brand-accent mt-8 transition-colors focus:outline-none">
+                  Book Service
+                  <i data-lucide="arrow-right"
+                    class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1.5"></i>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- See More/Less Button for Desktop -->
+        <div class="text-center mt-8 hidden lg:block" id="see-more-container">
+          <button id="services-see-more-btn"
+            class="inline-flex items-center justify-center bg-white hover:bg-brand-primary/5 border border-brand-primary/45 text-brand-primary px-5 py-2.5 rounded-full font-bold uppercase tracking-wider text-[11px] transition-all duration-300 hover:border-brand-primary focus:outline-none group">
+            <span id="see-more-text">See More Services</span>
+            <i id="see-more-icon" data-lucide="chevron-down"
+              class="w-3.5 h-3.5 ml-1.5 transition-transform duration-300"></i>
+          </button>
+        </div>
+
       </div>
+    </section>
 
-      <!-- Grid of Horizontal Modern Cards -->
-      <div class="grid grid-cols-2 gap-4 md:gap-6 ind-grid-trig">
+    <!-- SECTION 5 — WHY CHOOSE US -->
+    <section id="why-choose-us" class="py-6 lg:py-24 px-4 md:px-8 xl:px-16 bg-white relative overflow-hidden">
+      <div class="max-w-7xl mx-auto">
 
-        <!-- Industry 1 -->
-        <div
-          class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
-          data-aos="fade-up" data-aos-delay="50">
-          <div
-            class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
-            <i data-lucide="shopping-cart" class="w-6 h-6"></i>
-          </div>
-          <div>
-            <h4 class="font-bold text-base text-brand-primary mb-1">E-Commerce</h4>
-            <p class="text-xs text-brand-dark/60">Rapid pick-and-pack & e-logistics</p>
-          </div>
-        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+          <!-- Left Side: Interactive image container -->
+          <div class="lg:col-span-5 order-2 lg:order-1 relative why-img-trig">
+            <div class="absolute -top-6 -left-6 w-32 h-32 bg-brand-accent/25 rounded-full blur-2xl z-0"></div>
+            <div class="absolute -bottom-6 -right-6 w-48 h-48 bg-brand-primary/10 rounded-full blur-3xl z-0"></div>
 
-        <!-- Industry 2 -->
-        <div
-          class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
-          data-aos="fade-up" data-aos-delay="100">
-          <div
-            class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
-            <i data-lucide="store" class="w-6 h-6"></i>
+            <div
+              class="relative z-10 rounded-premium h-full overflow-hidden shadow-2xl border-4 border-white why-img-card"
+              data-aos="zoom-in" data-aos-duration="1000">
+              <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=1200&auto=format&fit=crop"
+                alt="Premium logistics warehousing Singapore"
+                class="w-full h-full object-cover object-left min-h-[350px] lg:min-h-[650px]" loading="lazy">
+              <!-- Embedded statistics badge -->
+              <div
+                class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 glass-card p-4 sm:p-6 rounded-2xl flex items-center justify-between border border-white/40 shadow-xl">
+                <div>
+                  <p class="text-xs uppercase font-bold tracking-wider text-brand-primary">Response Rate</p>
+                  <p class="text-3xl font-extrabold font-outfit text-brand-primary mt-1">Fast Response</p>
+                </div>
+                <div class="w-12 h-12 bg-brand-accent rounded-full flex items-center justify-center text-brand-dark">
+                  <i data-lucide="clock" class="w-6 h-6"></i>
+                </div>
+              </div>
+            </div>
           </div>
-          <div>
-            <h4 class="font-bold text-base text-brand-primary mb-1">Retail</h4>
-            <p class="text-xs text-brand-dark/60">Bulk pallet inventory allocation</p>
-          </div>
-        </div>
 
-        <!-- Industry 3 -->
-        <div
-          class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
-          data-aos="fade-up" data-aos-delay="150">
-          <div
-            class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
-            <i data-lucide="package-2" class="w-6 h-6"></i>
-          </div>
-          <div>
-            <h4 class="font-bold text-base text-brand-primary mb-1">FMCG</h4>
-            <p class="text-xs text-brand-dark/60">High turnover inventory storage</p>
-          </div>
-        </div>
-
-        <!-- Industry 4 -->
-        <div
-          class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
-          data-aos="fade-up" data-aos-delay="200">
-          <div
-            class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
-            <i data-lucide="factory" class="w-6 h-6"></i>
-          </div>
-          <div>
-            <h4 class="font-bold text-base text-brand-primary mb-1">Manufacturing</h4>
-            <p class="text-xs text-brand-dark/60">Raw materials & parts logistics</p>
-          </div>
-        </div>
-
-        <!-- Industry 5 -->
-        <div
-          class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
-          data-aos="fade-up" data-aos-delay="250">
-          <div
-            class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
-            <i data-lucide="cpu" class="w-6 h-6"></i>
-          </div>
-          <div>
-            <h4 class="font-bold text-base text-brand-primary mb-1">Electronics</h4>
-            <p class="text-xs text-brand-dark/60">Secure, high-value storage options</p>
-          </div>
-        </div>
-
-        <!-- Industry 6 -->
-        <div
-          class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
-          data-aos="fade-up" data-aos-delay="300">
-          <div
-            class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
-            <i data-lucide="activity" class="w-6 h-6"></i>
-          </div>
-          <div>
-            <h4 class="font-bold text-base text-brand-primary mb-1">Healthcare</h4>
-            <p class="text-xs text-brand-dark/60">Clean storage & careful handling</p>
-          </div>
-        </div>
-
-        <!-- Industry 7 -->
-        <div
-          class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
-          data-aos="fade-up" data-aos-delay="350">
-          <div
-            class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
-            <i data-lucide="truck" class="w-6 h-6"></i>
-          </div>
-          <div>
-            <h4 class="font-bold text-base text-brand-primary mb-1">Distribution</h4>
-            <p class="text-xs text-brand-dark/60">Efficient hub-and-spoke distribution</p>
-          </div>
-        </div>
-
-        <!-- Industry 8 -->
-        <div
-          class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
-          data-aos="fade-up" data-aos-delay="400">
-          <div
-            class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
-            <i data-lucide="globe" class="w-6 h-6"></i>
-          </div>
-          <div>
-            <h4 class="font-bold text-base text-brand-primary mb-1">Import & Export</h4>
-            <p class="text-xs text-brand-dark/60">Customs, cross-border, & transshipment</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- SECTION 7 — PROCESS (How We Work) -->
-  <section id="process" class="py-6 lg:py-24 px-4 md:px-8 xl:px-16 bg-white relative overflow-hidden">
-    <div class="max-w-5xl mx-auto relative">
-
-      <!-- Section Headers -->
-      <div class="text-center mb-20 proc-header-trig" data-aos="fade-up">
-        <span class="text-brand-accent font-semibold text-sm uppercase tracking-widest block mb-2 proc-badge">Operation
-          Workflow</span>
-        <h2 class="text-3xl md:text-4xl font-extrabold font-outfit text-brand-primary tracking-tight proc-title">
-          How We Work
-        </h2>
-        <div class="w-16 h-1 bg-brand-accent mx-auto mt-4 rounded-full proc-divider"></div>
-      </div>
-
-      <!-- Vertical Timeline Element -->
-      <div class="relative timeline-container px-4">
-        <!-- Div Line for scroll-drawing animation -->
-        <div class="absolute left-6 md:left-1/2 top-0 bottom-0 w-1 -translate-x-1/2 z-0 hidden sm:block bg-gray-200">
-          <div id="animated-timeline-line" class="w-full h-0 bg-brand-primary transition-all duration-300 origin-top">
-          </div>
-        </div>
-
-        <!-- Vertical backup line for mobile (gray line) -->
-        <div class="absolute left-6 top-0 bottom-0 w-1 bg-gray-200 z-0 sm:hidden"></div>
-
-        <!-- Step 1: Consultation -->
-        <div
-          class="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between mb-16 process-step"
-          data-aos="fade-up">
-          <!-- Step marker -->
-          <div
-            class="absolute left-6 md:left-1/2 w-10 h-10 bg-brand-primary text-white border-4 border-white rounded-full flex items-center justify-center font-bold -translate-x-1/2 shadow-md z-20 step-number">
-            1</div>
-
-          <div
-            class="w-full md:w-[45%] pl-14 md:pl-0 md:text-right flex flex-col items-start md:items-end gap-2 pr-0 md:pr-8">
-            <span class="text-brand-accent font-semibold text-xs uppercase tracking-widest">Stage 01</span>
-            <h3 class="text-xl font-bold font-outfit text-brand-primary">Consultation</h3>
-            <p class="text-sm text-brand-dark/70 leading-relaxed max-w-sm">
-              We analyze your storage, volume, and logistical demands to prepare a scalable setup strategy.
+          <!-- Right Side: Content & Features Grid -->
+          <div class="lg:col-span-7 order-1 lg:order-2 flex flex-col gap-6 why-content-trig" data-aos="fade-up">
+            <div>
+              <span class="text-brand-accent font-semibold text-sm uppercase tracking-widest block mb-2 why-badge">Why
+                Work With Us</span>
+              <h2 class="text-3xl md:text-4xl font-extrabold font-outfit text-brand-primary tracking-tight why-title">
+                Why Businesses Choose UrbanBridge
+              </h2>
+            </div>
+            <p class="text-brand-dark/70 text-sm md:text-base leading-relaxed why-desc">
+              We understand that warehousing is more than storage. It's about speed, responsiveness, and flexibility.
+              Our
+              operations in Singapore deliver unmatched reliability to support your enterprise growth.
             </p>
-          </div>
-          <div class="hidden md:block w-[10%]"></div>
-          <div class="w-full md:w-[45%] pl-14 md:pl-8 mt-2 md:mt-0 flex items-center">
-            <div class="w-12 h-12 bg-brand-primary/5 text-brand-primary rounded-xl flex items-center justify-center">
-              <i data-lucide="message-square" class="w-6 h-6"></i>
+
+            <!-- The 8 Feature Badges Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4 why-grid">
+
+              <!-- Feature 1 -->
+              <div
+                class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
+                data-aos="fade-up" data-aos-delay="50">
+                <div
+                  class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
+                  <i data-lucide="layout" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-brand-primary">Flexible Warehousing</h4>
+                </div>
+              </div>
+
+              <!-- Feature 2 -->
+              <div
+                class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
+                data-aos="fade-up" data-aos-delay="100">
+                <div
+                  class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
+                  <i data-lucide="dollar-sign" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-brand-primary">Cost Effective</h4>
+                </div>
+              </div>
+
+              <!-- Feature 3 -->
+              <div
+                class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
+                data-aos="fade-up" data-aos-delay="150">
+                <div
+                  class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
+                  <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-brand-primary">Trained Personnel</h4>
+                </div>
+              </div>
+
+              <!-- Feature 4 -->
+              <div
+                class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
+                data-aos="fade-up" data-aos-delay="200">
+                <div
+                  class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
+                  <i data-lucide="send" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-brand-primary">Fast Deployment</h4>
+                </div>
+              </div>
+
+              <!-- Feature 5 -->
+              <div
+                class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
+                data-aos="fade-up" data-aos-delay="250">
+                <div
+                  class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
+                  <i data-lucide="lock" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-brand-primary">Secure Inventory</h4>
+                </div>
+              </div>
+
+              <!-- Feature 6 -->
+              <div
+                class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
+                data-aos="fade-up" data-aos-delay="300">
+                <div
+                  class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
+                  <i data-lucide="trending-up" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-brand-primary">Scalable Solutions</h4>
+                </div>
+              </div>
+
+              <!-- Feature 7 -->
+              <div
+                class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
+                data-aos="fade-up" data-aos-delay="350">
+                <div
+                  class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
+                  <i data-lucide="check-square" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-brand-primary">Reliable Fulfillment</h4>
+                </div>
+              </div>
+
+              <!-- Feature 8 -->
+              <div
+                class="flex items-center gap-4 bg-brand-bg hover:bg-brand-primary/5 border border-gray-100 hover:border-brand-primary/20 rounded-xl p-4 transition-all duration-300 why-item"
+                data-aos="fade-up" data-aos-delay="400">
+                <div
+                  class="w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0">
+                  <i data-lucide="phone-call" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-brand-primary">Dedicated Support</h4>
+                </div>
+              </div>
+
             </div>
           </div>
         </div>
 
-        <!-- Step 2: Warehouse Planning -->
-        <div
-          class="relative z-10 flex flex-col md:flex-row-reverse items-start md:items-center justify-between mb-16 process-step"
-          data-aos="fade-up">
-          <!-- Step marker -->
-          <div
-            class="absolute left-6 md:left-1/2 w-10 h-10 bg-brand-primary text-white border-4 border-white rounded-full flex items-center justify-center font-bold -translate-x-1/2 shadow-md z-20 step-number">
-            2</div>
+      </div>
+    </section>
 
-          <div class="w-full md:w-[45%] pl-14 md:pl-8 flex flex-col items-start gap-2">
-            <span class="text-brand-accent font-semibold text-xs uppercase tracking-widest">Stage 02</span>
-            <h3 class="text-xl font-bold font-outfit text-brand-primary">Warehouse Planning</h3>
-            <p class="text-sm text-brand-dark/70 leading-relaxed max-w-sm">
-              SOP definitions, pallet layout mapping, inventory tagging systems, and workforce capacity allocations.
-            </p>
-          </div>
-          <div class="hidden md:block w-[10%]"></div>
-          <div
-            class="w-full md:w-[45%] pl-14 md:pl-0 md:text-right mt-2 md:mt-0 flex items-center justify-start md:justify-end pr-0 md:pr-8">
-            <div class="w-12 h-12 bg-brand-primary/5 text-brand-primary rounded-xl flex items-center justify-center">
-              <i data-lucide="git-branch" class="w-6 h-6"></i>
-            </div>
-          </div>
+    <!-- SECTION 6 — INDUSTRIES WE SERVE -->
+    <section id="industries" class="py-6 lg:py-24 px-4 md:px-8 xl:px-16 bg-brand-bg overflow-hidden relative">
+      <!-- Ambient light background overlay -->
+      <div class="absolute -right-40 -top-40 w-96 h-96 bg-brand-accent/5 rounded-full blur-[100px] pointer-events-none">
+      </div>
+
+      <div class="max-w-7xl mx-auto">
+
+        <!-- Section Headers -->
+        <div class="text-center max-w-2xl mx-auto mb-16 ind-header-trig" data-aos="fade-up">
+          <span class="text-brand-accent font-semibold text-sm uppercase tracking-widest block mb-2 ind-badge">Market
+            Segments</span>
+          <h2 class="text-3xl md:text-4xl font-extrabold font-outfit text-brand-primary tracking-tight ind-title">
+            Industries We Serve
+          </h2>
+          <div class="w-16 h-1 bg-brand-accent mx-auto mt-4 rounded-full ind-divider"></div>
         </div>
 
-        <!-- Step 3: Execution -->
-        <div
-          class="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between mb-16 process-step"
-          data-aos="fade-up">
-          <!-- Step marker -->
-          <div
-            class="absolute left-6 md:left-1/2 w-10 h-10 bg-brand-primary text-white border-4 border-white rounded-full flex items-center justify-center font-bold -translate-x-1/2 shadow-md z-20 step-number">
-            3</div>
+        <!-- Grid of Horizontal Modern Cards -->
+        <div class="grid grid-cols-2 gap-4 md:gap-6 ind-grid-trig">
 
+          <!-- Industry 1 -->
           <div
-            class="w-full md:w-[45%] pl-14 md:pl-0 md:text-right flex flex-col items-start md:items-end gap-2 pr-0 md:pr-8">
-            <span class="text-brand-accent font-semibold text-xs uppercase tracking-widest">Stage 03</span>
-            <h3 class="text-xl font-bold font-outfit text-brand-primary">Execution</h3>
-            <p class="text-sm text-brand-dark/70 leading-relaxed max-w-sm">
-              Seamless cargo storage, inventory dispatching, and manpower operations with daily performance audits.
-            </p>
-          </div>
-          <div class="hidden md:block w-[10%]"></div>
-          <div class="w-full md:w-[45%] pl-14 md:pl-8 mt-2 md:mt-0 flex items-center">
-            <div class="w-12 h-12 bg-brand-primary/5 text-brand-primary rounded-xl flex items-center justify-center">
-              <i data-lucide="play" class="w-6 h-6"></i>
+            class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
+            data-aos="fade-up" data-aos-delay="50">
+            <div
+              class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
+              <i data-lucide="shopping-cart" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-base text-brand-primary mb-1">E-Commerce</h4>
+              <p class="text-xs text-brand-dark/60">Rapid pick-and-pack & e-logistics</p>
             </div>
           </div>
-        </div>
 
-        <!-- Step 4: Ongoing Support -->
-        <div
-          class="relative z-10 flex flex-col md:flex-row-reverse items-start md:items-center justify-between process-step"
-          data-aos="fade-up">
-          <!-- Step marker -->
+          <!-- Industry 2 -->
           <div
-            class="absolute left-6 md:left-1/2 w-10 h-10 bg-brand-primary text-white border-4 border-white rounded-full flex items-center justify-center font-bold -translate-x-1/2 shadow-md z-20 step-number">
-            4</div>
-
-          <div class="w-full md:w-[45%] pl-14 md:pl-8 flex flex-col items-start gap-2">
-            <span class="text-brand-accent font-semibold text-xs uppercase tracking-widest">Stage 04</span>
-            <h3 class="text-xl font-bold font-outfit text-brand-primary">Ongoing Support</h3>
-            <p class="text-sm text-brand-dark/70 leading-relaxed max-w-sm">
-              Continuous dashboard tracking, regular cargo status check-ins, and flexible space expansions.
-            </p>
+            class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
+            data-aos="fade-up" data-aos-delay="100">
+            <div
+              class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
+              <i data-lucide="store" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-base text-brand-primary mb-1">Retail</h4>
+              <p class="text-xs text-brand-dark/60">Bulk pallet inventory allocation</p>
+            </div>
           </div>
-          <div class="hidden md:block w-[10%]"></div>
+
+          <!-- Industry 3 -->
           <div
-            class="w-full md:w-[45%] pl-14 md:pl-0 md:text-right mt-2 md:mt-0 flex items-center justify-start md:justify-end pr-0 md:pr-8">
-            <div class="w-12 h-12 bg-brand-primary/5 text-brand-primary rounded-xl flex items-center justify-center">
+            class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
+            data-aos="fade-up" data-aos-delay="150">
+            <div
+              class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
+              <i data-lucide="package-2" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-base text-brand-primary mb-1">FMCG</h4>
+              <p class="text-xs text-brand-dark/60">High turnover inventory storage</p>
+            </div>
+          </div>
+
+          <!-- Industry 4 -->
+          <div
+            class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
+            data-aos="fade-up" data-aos-delay="200">
+            <div
+              class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
+              <i data-lucide="factory" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-base text-brand-primary mb-1">Manufacturing</h4>
+              <p class="text-xs text-brand-dark/60">Raw materials & parts logistics</p>
+            </div>
+          </div>
+
+          <!-- Industry 5 -->
+          <div
+            class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
+            data-aos="fade-up" data-aos-delay="250">
+            <div
+              class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
+              <i data-lucide="cpu" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-base text-brand-primary mb-1">Electronics</h4>
+              <p class="text-xs text-brand-dark/60">Secure, high-value storage options</p>
+            </div>
+          </div>
+
+          <!-- Industry 6 -->
+          <div
+            class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
+            data-aos="fade-up" data-aos-delay="300">
+            <div
+              class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
               <i data-lucide="activity" class="w-6 h-6"></i>
             </div>
+            <div>
+              <h4 class="font-bold text-base text-brand-primary mb-1">Healthcare</h4>
+              <p class="text-xs text-brand-dark/60">Clean storage & careful handling</p>
+            </div>
           </div>
-        </div>
 
+          <!-- Industry 7 -->
+          <div
+            class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
+            data-aos="fade-up" data-aos-delay="350">
+            <div
+              class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
+              <i data-lucide="truck" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-base text-brand-primary mb-1">Distribution</h4>
+              <p class="text-xs text-brand-dark/60">Efficient hub-and-spoke distribution</p>
+            </div>
+          </div>
+
+          <!-- Industry 8 -->
+          <div
+            class="bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-brand-accent p-4 sm:p-6 transition-all duration-300 hover:-translate-y-2 flex flex-col items-start gap-4 group ind-card"
+            data-aos="fade-up" data-aos-delay="400">
+            <div
+              class="w-12 h-12 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center shrink-0 transition-colors group-hover:bg-brand-primary group-hover:text-white">
+              <i data-lucide="globe" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-base text-brand-primary mb-1">Import & Export</h4>
+              <p class="text-xs text-brand-dark/60">Customs, cross-border, & transshipment</p>
+            </div>
+          </div>
+
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SECTION 8 — STATISTICS -->
-  <section id="statistics" class="py-20 px-4 md:px-8 xl:px-16 bg-brand-primary text-white relative overflow-hidden">
-    <!-- Glowing backgrounds -->
-    <div
-      class="absolute bottom-0 right-0 w-[400px] h-[400px] bg-brand-secondary/40 rounded-full blur-[120px] pointer-events-none">
-    </div>
-    <div
-      class="absolute top-0 left-0 w-[300px] h-[300px] bg-brand-accent/20 rounded-full blur-[100px] pointer-events-none">
-    </div>
+    <!-- SECTION 7 — PROCESS (How We Work) -->
+    <section id="process" class="py-6 lg:py-24 px-4 md:px-8 xl:px-16 bg-white relative overflow-hidden">
+      <div class="max-w-5xl mx-auto relative">
 
-    <div class="max-w-7xl mx-auto relative z-10">
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 text-center stats-grid-trig">
-
-        <!-- Stat 1 -->
-        <div class="flex flex-col items-center justify-center gap-2 stat-counter-item" data-aos="fade-up"
-          data-aos-delay="50">
-          <div class="text-4xl md:text-5xl lg:text-6xl font-extrabold font-outfit text-brand-accent flex items-center">
-            <span class="counter-num" data-target="50">0</span>+
-          </div>
-          <span class="text-sm md:text-base font-medium text-white/80">Projects Completed</span>
+        <!-- Section Headers -->
+        <div class="text-center mb-20 proc-header-trig" data-aos="fade-up">
+          <span
+            class="text-brand-accent font-semibold text-sm uppercase tracking-widest block mb-2 proc-badge">Operation
+            Workflow</span>
+          <h2 class="text-3xl md:text-4xl font-extrabold font-outfit text-brand-primary tracking-tight proc-title">
+            How We Work
+          </h2>
+          <div class="w-16 h-1 bg-brand-accent mx-auto mt-4 rounded-full proc-divider"></div>
         </div>
 
-        <!-- Stat 2 -->
-        <div class="flex flex-col items-center justify-center gap-2 stat-counter-item" data-aos="fade-up"
-          data-aos-delay="150">
-          <div class="text-4xl md:text-5xl lg:text-6xl font-extrabold font-outfit text-brand-accent flex items-center">
-            <span class="counter-num" data-target="98">0</span>%
+        <!-- Vertical Timeline Element -->
+        <div class="relative timeline-container px-4">
+          <!-- Div Line for scroll-drawing animation -->
+          <div class="absolute left-6 md:left-1/2 top-0 bottom-0 w-1 -translate-x-1/2 z-0 hidden sm:block bg-gray-200">
+            <div id="animated-timeline-line" class="w-full h-0 bg-brand-primary transition-all duration-300 origin-top">
+            </div>
           </div>
-          <span class="text-sm md:text-base font-medium text-white/80">Customer Satisfaction</span>
-        </div>
 
-        <!-- Stat 3 -->
-        <div class="flex flex-col items-center justify-center gap-2 stat-counter-item" data-aos="fade-up"
-          data-aos-delay="250">
-          <div class="text-4xl md:text-5xl lg:text-6xl font-extrabold font-outfit text-brand-accent flex items-center">
-            <span class="counter-num" data-target="50">0</span>+
-          </div>
-          <span class="text-sm md:text-base font-medium text-white/80">Warehouse Staff</span>
-        </div>
+          <!-- Vertical backup line for mobile (gray line) -->
+          <div class="absolute left-6 top-0 bottom-0 w-1 bg-gray-200 z-0 sm:hidden"></div>
 
-        <!-- Stat 4 -->
-        <div class="flex flex-col items-center justify-center gap-2 stat-counter-item" data-aos="fade-up"
-          data-aos-delay="350">
-          <div class="text-4xl md:text-5xl lg:text-6xl font-extrabold font-outfit text-brand-accent flex items-center">
-            24/7
-          </div>
-          <span class="text-sm md:text-base font-medium text-white/80">Support Availability</span>
-        </div>
+          <!-- Step 1: Consultation -->
+          <div
+            class="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between mb-16 process-step"
+            data-aos="fade-up">
+            <!-- Step marker -->
+            <div
+              class="absolute left-6 md:left-1/2 w-10 h-10 bg-brand-primary text-white border-4 border-white rounded-full flex items-center justify-center font-bold -translate-x-1/2 shadow-md z-20 step-number">
+              1</div>
 
-      </div>
-    </div>
-  </section>
-
-  <!-- SECTION 9 — CONTACT SECTION -->
-  <section id="contact" class="py-6 lg:py-24 px-0 md:px-8 xl:px-16 bg-brand-bg relative overflow-hidden">
-    <div
-      class="absolute -left-40 -bottom-40 w-96 h-96 bg-brand-primary/5 rounded-full blur-[100px] pointer-events-none">
-    </div>
-
-    <div class="max-w-7xl mx-auto relative z-10">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
-
-        <!-- LEFT: Contact Details -->
-        <div class="lg:col-span-5 flex flex-col px-4 lg:px-0 justify-between gap-8 contact-details-trig"
-          data-aos="fade-up">
-          <div class="space-y-6">
-            <span class="text-brand-accent font-semibold text-sm uppercase tracking-widest block mb-2 contact-badge">Get
-              In Touch</span>
-            <h2 class="text-2xl md:text-4xl font-extrabold font-outfit text-brand-primary tracking-tight contact-title">
-              Request a Free Quote
-            </h2>
-            <p class="text-brand-dark/70 text-xs md:text-base leading-relaxed contact-desc">
-              Partner with UrbanBridge Logistics for professional operations. Let our team customize a warehouse layout
-              and pricing scheme that helps you scale.
-            </p>
-
-            <div class="space-y-6 pt-6 contact-items">
-              <!-- Phone -->
-              <div class="flex items-center gap-4 contact-item">
-                <div
-                  class="w-12 h-12 bg-brand-primary text-white rounded-xl flex items-center justify-center shadow-md">
-                  <i data-lucide="phone" class="w-5 h-5"></i>
-                </div>
-                <div>
-                  <p class="text-xs text-brand-dark/60 font-bold uppercase tracking-wide">Call Us Directly</p>
-                  <a href="tel:+65 84672723"
-                    class="text-sm md:text-base font-bold text-brand-primary hover:text-brand-accent transition-colors">+65 84672723</a>
-                </div>
-              </div>
-
-              <!-- Email -->
-              <div class="flex items-center gap-4 contact-item">
-                <div
-                  class="w-12 h-12 bg-brand-primary text-white rounded-xl flex items-center justify-center shadow-md">
-                  <i data-lucide="mail" class="w-5 h-5"></i>
-                </div>
-                <div>
-                  <p class="text-xs text-brand-dark/60 font-bold uppercase tracking-wide">Email Inquiries</p>
-                  <a href="mailto:operations@urbanbridgelogistics.com"
-                    class="text-sm md:text-base font-bold text-brand-primary hover:text-brand-accent transition-colors break-all">operations@urbanbridgelogistics.com</a>
-                </div>
-              </div>
-
-              <!-- Location -->
-              <div class="flex items-center gap-4 contact-item">
-                <div
-                  class="w-12 h-12 bg-brand-primary text-white rounded-xl flex items-center justify-center shadow-md">
-                  <i data-lucide="map-pin" class="w-5 h-5"></i>
-                </div>
-                <div>
-                  <p class="text-xs text-brand-dark/60 font-bold uppercase tracking-wide">Main Office & Warehouse</p>
-                  <p class="text-sm md:text-base font-bold text-brand-primary">68 Circular Road, #02-01, Singapore 049422</p>
-                </div>
+            <div
+              class="w-full md:w-[45%] pl-14 md:pl-0 md:text-right flex flex-col items-start md:items-end gap-2 pr-0 md:pr-8">
+              <span class="text-brand-accent font-semibold text-xs uppercase tracking-widest">Stage 01</span>
+              <h3 class="text-xl font-bold font-outfit text-brand-primary">Consultation</h3>
+              <p class="text-sm text-brand-dark/70 leading-relaxed max-w-sm">
+                We analyze your storage, volume, and logistical demands to prepare a scalable setup strategy.
+              </p>
+            </div>
+            <div class="hidden md:block w-[10%]"></div>
+            <div class="w-full md:w-[45%] pl-14 md:pl-8 mt-2 md:mt-0 flex items-center">
+              <div class="w-12 h-12 bg-brand-primary/5 text-brand-primary rounded-xl flex items-center justify-center">
+                <i data-lucide="message-square" class="w-6 h-6"></i>
               </div>
             </div>
           </div>
 
-          <!-- Quick feedback note -->
+          <!-- Step 2: Warehouse Planning -->
           <div
-            class="bg-brand-primary/5 border border-brand-primary/10 p-5 rounded-xl flex items-start gap-3 contact-note">
-            <i data-lucide="info" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
-            <p class="text-xs text-brand-dark/70 leading-relaxed">
-              <strong>Need emergency supply labor or storage?</strong> Call our direct operations hotline for immediate assistance.
-            </p>
-          </div>
-        </div>
+            class="relative z-10 flex flex-col md:flex-row-reverse items-start md:items-center justify-between mb-16 process-step"
+            data-aos="fade-up">
+            <!-- Step marker -->
+            <div
+              class="absolute left-6 md:left-1/2 w-10 h-10 bg-brand-primary text-white border-4 border-white rounded-full flex items-center justify-center font-bold -translate-x-1/2 shadow-md z-20 step-number">
+              2</div>
 
-        <!-- RIGHT: Large Form -->
-        <div class="lg:col-span-7 contact-form-trig">
+            <div class="w-full md:w-[45%] pl-14 md:pl-8 flex flex-col items-start gap-2">
+              <span class="text-brand-accent font-semibold text-xs uppercase tracking-widest">Stage 02</span>
+              <h3 class="text-xl font-bold font-outfit text-brand-primary">Warehouse Planning</h3>
+              <p class="text-sm text-brand-dark/70 leading-relaxed max-w-sm">
+                SOP definitions, pallet layout mapping, inventory tagging systems, and workforce capacity allocations.
+              </p>
+            </div>
+            <div class="hidden md:block w-[10%]"></div>
+            <div
+              class="w-full md:w-[45%] pl-14 md:pl-0 md:text-right mt-2 md:mt-0 flex items-center justify-start md:justify-end pr-0 md:pr-8">
+              <div class="w-12 h-12 bg-brand-primary/5 text-brand-primary rounded-xl flex items-center justify-center">
+                <i data-lucide="git-branch" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3: Execution -->
           <div
-            class="bg-white rounded-premium border border-gray-100 shadow-premium p-4 lg:p-8 relative overflow-hidden contact-form-card"
-            data-aos="fade-up" data-aos-delay="150">
-            <h3 class="text-xl font-bold font-outfit text-brand-primary mb-3 lg:mb-6 flex items-center gap-2">
-              <i data-lucide="file-text" class="w-5 h-5 text-brand-accent"></i>
-              Detailed Inquiries Form
-            </h3>
+            class="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between mb-16 process-step"
+            data-aos="fade-up">
+            <!-- Step marker -->
+            <div
+              class="absolute left-6 md:left-1/2 w-10 h-10 bg-brand-primary text-white border-4 border-white rounded-full flex items-center justify-center font-bold -translate-x-1/2 shadow-md z-20 step-number">
+              3</div>
 
-            <form id="contact-quote-form" class="space-y-4 lg:space-y-6" novalidate>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
-                <!-- Full Name -->
-                <div>
-                  <label for="contact-name" class="block text-xs font-semibold text-brand-dark/80 mb-2">Full Name <span
-                      class="text-red-500">*</span></label>
-                  <div class="relative">
-                    <input type="text" id="contact-name" name="name" required
-                      class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl"
-                      placeholder="John Doe">
-                    <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Please enter your
-                      name</span>
-                  </div>
-                </div>
-
-                <!-- Company Name -->
-                <div>
-                  <label for="contact-company" class="block text-xs font-semibold text-brand-dark/80 mb-2">Company Name
-                    <span class="text-red-500">*</span></label>
-                  <div class="relative">
-                    <input type="text" id="contact-company" name="company" required
-                      class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl"
-                      placeholder="Company Pte Ltd">
-                    <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Company name
-                      required</span>
-                  </div>
-                </div>
+            <div
+              class="w-full md:w-[45%] pl-14 md:pl-0 md:text-right flex flex-col items-start md:items-end gap-2 pr-0 md:pr-8">
+              <span class="text-brand-accent font-semibold text-xs uppercase tracking-widest">Stage 03</span>
+              <h3 class="text-xl font-bold font-outfit text-brand-primary">Execution</h3>
+              <p class="text-sm text-brand-dark/70 leading-relaxed max-w-sm">
+                Seamless cargo storage, inventory dispatching, and manpower operations with daily performance audits.
+              </p>
+            </div>
+            <div class="hidden md:block w-[10%]"></div>
+            <div class="w-full md:w-[45%] pl-14 md:pl-8 mt-2 md:mt-0 flex items-center">
+              <div class="w-12 h-12 bg-brand-primary/5 text-brand-primary rounded-xl flex items-center justify-center">
+                <i data-lucide="play" class="w-6 h-6"></i>
               </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
-                <!-- Email -->
-                <div>
-                  <label for="contact-email" class="block text-xs font-semibold text-brand-dark/80 mb-2">Email Address
-                    <span class="text-red-500">*</span></label>
-                  <div class="relative">
-                    <input type="email" id="contact-email" name="email" required
-                      class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl"
-                      placeholder="john@company.com">
-                    <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Enter a valid
-                      email</span>
-                  </div>
-                </div>
-
-                <!-- Phone -->
-                <div>
-                  <label for="contact-phone" class="block text-xs font-semibold text-brand-dark/80 mb-2">Phone Number
-                    <span class="text-red-500">*</span></label>
-                  <div class="relative">
-                    <input type="tel" id="contact-phone" name="phone" required
-                      class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl"
-                      placeholder="+91  9123 4567">
-                    <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Enter a valid
-                      phone number</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
-                <!-- Service Required -->
-                <div>
-                  <label for="contact-service" class="block text-xs font-semibold text-brand-dark/80 mb-2">Service
-                    Required <span class="text-red-500">*</span></label>
-                  <div class="relative">
-                    <select id="contact-service" name="service" required
-                      class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl text-brand-dark/95">
-                      <option value="" disabled selected>Choose service</option>
-                      <option value="loading-unloading">Loading & Unloading</option>
-                      <option value="storage-solutions">Storage Solutions</option>
-                      <option value="packing-services">Packing Services</option>
-                      <option value="fulfillment-services">Fulfillment Services</option>
-                      <option value="materials-supply">Materials Supply</option>
-                      <option value="warehouse-staff">Warehouse Staff</option>
-                      <option value="reverse-logistics">Reverse Logistics & Returns</option>
-                      <option value="kitting-assembly">Kitting & Value-Added Services</option>
-                      <option value="inventory-auditing">Inventory Auditing & Cycle Counting</option>
-                      <option value="last-mile-delivery">Last-Mile & Distribution</option>
-                      <option value="climate-controlled">Climate-Controlled Storage</option>
-                      <option value="supply-chain-analytics">Supply Chain Optimization</option>
-                    </select>
-                    <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Select a
-                      service</span>
-                  </div>
-                </div>
-
-                <!-- Storage Space Required -->
-                <div>
-                  <label for="contact-space" class="block text-xs font-semibold text-brand-dark/80 mb-2">Storage Space
-                    Required <span class="text-red-500">*</span></label>
-                  <div class="relative">
-                    <select id="contact-space" name="space" required
-                      class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl text-brand-dark/95">
-                      <option value="" disabled selected>Select space</option>
-                      <option value="under-50">Under 50 Pallet Spaces</option>
-                      <option value="50-200">50 - 200 Pallet Spaces</option>
-                      <option value="200-500">200 - 500 Pallet Spaces</option>
-                      <option value="over-500">Over 500 Pallet Spaces</option>
-                      <option value="manpower-only">Manpower Supply Only</option>
-                      <option value="not-sure">Not Sure / Negotiable</option>
-                    </select>
-                    <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Select storage
-                      space</span>
-                  </div>
-                </div>
-
-                <!-- Project Duration -->
-                <div>
-                  <label for="contact-duration" class="block text-xs font-semibold text-brand-dark/80 mb-2">Project
-                    Duration <span class="text-red-500">*</span></label>
-                  <div class="relative">
-                    <select id="contact-duration" name="duration" required
-                      class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl text-brand-dark/95">
-                      <option value="" disabled selected>Select duration</option>
-                      <option value="short-term">Short-Term (< 3 Months)</option>
-                      <option value="medium-term">Medium-Term (3-12 Months)</option>
-                      <option value="long-term">Long-Term (> 1 Year)</option>
-                      <option value="ad-hoc">Ad-Hoc / Single Project</option>
-                    </select>
-                    <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Select a
-                      duration</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Message -->
-              <div>
-                <label for="contact-message" class="block text-xs font-semibold text-brand-dark/80 mb-2">Your
-                  Requirements / Message</label>
-                <textarea id="contact-message" name="message" rows="3"
-                  class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl"
-                  placeholder="Tell us more about your inventory type, handling requirements, special instructions, and deployment schedule."></textarea>
-              </div>
-
-              <!-- Submit Button -->
-              <button type="submit"
-                class="w-full bg-brand-primary hover:bg-brand-secondary text-white font-bold py-3 px-4 lg:py-4 lg:px-8 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg font-outfit uppercase tracking-wider text-xs sm:text-sm focus:outline-none flex items-center justify-center gap-2 mt-4 hover:scale-[1.01]">
-                Request Customized Proposal
-                <i data-lucide="arrow-right" class="w-4 h-4"></i>
-              </button>
-            </form>
+            </div>
           </div>
-        </div>
 
+          <!-- Step 4: Ongoing Support -->
+          <div
+            class="relative z-10 flex flex-col md:flex-row-reverse items-start md:items-center justify-between process-step"
+            data-aos="fade-up">
+            <!-- Step marker -->
+            <div
+              class="absolute left-6 md:left-1/2 w-10 h-10 bg-brand-primary text-white border-4 border-white rounded-full flex items-center justify-center font-bold -translate-x-1/2 shadow-md z-20 step-number">
+              4</div>
+
+            <div class="w-full md:w-[45%] pl-14 md:pl-8 flex flex-col items-start gap-2">
+              <span class="text-brand-accent font-semibold text-xs uppercase tracking-widest">Stage 04</span>
+              <h3 class="text-xl font-bold font-outfit text-brand-primary">Ongoing Support</h3>
+              <p class="text-sm text-brand-dark/70 leading-relaxed max-w-sm">
+                Continuous dashboard tracking, regular cargo status check-ins, and flexible space expansions.
+              </p>
+            </div>
+            <div class="hidden md:block w-[10%]"></div>
+            <div
+              class="w-full md:w-[45%] pl-14 md:pl-0 md:text-right mt-2 md:mt-0 flex items-center justify-start md:justify-end pr-0 md:pr-8">
+              <div class="w-12 h-12 bg-brand-primary/5 text-brand-primary rounded-xl flex items-center justify-center">
+                <i data-lucide="activity" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SECTION 10 — CTA SECTION -->
-  <section class="py-6 md:py-20 px-4 md:px-8 xl:px-16 bg-white relative overflow-hidden">
-    <div class="max-w-6xl mx-auto relative z-10 cta-container" data-aos="fade-up">
+    <!-- SECTION 8 — STATISTICS -->
+    <section id="statistics" class="py-20 px-4 md:px-8 xl:px-16 bg-brand-primary text-white relative overflow-hidden">
+      <!-- Glowing backgrounds -->
       <div
-        class="bg-gradient-to-r from-brand-primary to-brand-secondary rounded-premium p-8 md:p-16 text-center text-white relative overflow-hidden shadow-2xl border border-white/10">
-        <!-- Accent circles inside banner -->
-        <div class="absolute -top-32 -left-32 w-64 h-64 bg-brand-accent/20 rounded-full blur-2xl"></div>
-        <div class="absolute -bottom-32 -right-32 w-64 h-64 bg-brand-accent/20 rounded-full blur-2xl"></div>
-
-        <span
-          class="inline-block bg-brand-accent/15 border border-brand-accent/30 text-brand-lightGold text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-6">
-          Optimize Operations
-        </span>
-
-        <h2 class="text-xl sm:text-3xl md:text-5xl font-extrabold font-outfit mb-6 max-w-3xl mx-auto leading-tight">
-          Ready to Optimize Your Warehousing Operations?
-        </h2>
-
-        <p class="text-xs sm:text-sm md:text-base text-white/80 max-w-xl mx-auto mb-8 font-normal leading-relaxed">
-          Contact UrbanBridge Logistics today. Receive custom configurations and scalable warehousing quotes for your
-          Singapore business.
-        </p>
-
-        <button onclick="openQuoteModal()"
-          class="inline-flex items-center justify-center bg-brand-accent hover:bg-brand-lightGold text-brand-dark px-4 md:px-8 py-4 md:py-4 rounded-full font-bold uppercase tracking-wider text-xs md:text-sm transition-all duration-300 shadow-lg shadow-brand-accent/20 hover:scale-105 group cta-btn">
-          Get Your Free Quote Today
-          <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1"></i>
-        </button>
+        class="absolute bottom-0 right-0 w-[400px] h-[400px] bg-brand-secondary/40 rounded-full blur-[120px] pointer-events-none">
       </div>
-    </div>
-  </section>
+      <div
+        class="absolute top-0 left-0 w-[300px] h-[300px] bg-brand-accent/20 rounded-full blur-[100px] pointer-events-none">
+      </div>
+
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 text-center stats-grid-trig">
+
+          <!-- Stat 1 -->
+          <div class="flex flex-col items-center justify-center gap-2 stat-counter-item" data-aos="fade-up"
+            data-aos-delay="50">
+            <div
+              class="text-4xl md:text-5xl lg:text-6xl font-extrabold font-outfit text-brand-accent flex items-center">
+              <span class="counter-num" data-target="50">0</span>+
+            </div>
+            <span class="text-sm md:text-base font-medium text-white/80">Projects Completed</span>
+          </div>
+
+          <!-- Stat 2 -->
+          <div class="flex flex-col items-center justify-center gap-2 stat-counter-item" data-aos="fade-up"
+            data-aos-delay="150">
+            <div
+              class="text-4xl md:text-5xl lg:text-6xl font-extrabold font-outfit text-brand-accent flex items-center">
+              <span class="counter-num" data-target="98">0</span>%
+            </div>
+            <span class="text-sm md:text-base font-medium text-white/80">Customer Satisfaction</span>
+          </div>
+
+          <!-- Stat 3 -->
+          <div class="flex flex-col items-center justify-center gap-2 stat-counter-item" data-aos="fade-up"
+            data-aos-delay="250">
+            <div
+              class="text-4xl md:text-5xl lg:text-6xl font-extrabold font-outfit text-brand-accent flex items-center">
+              <span class="counter-num" data-target="50">0</span>+
+            </div>
+            <span class="text-sm md:text-base font-medium text-white/80">Warehouse Staff</span>
+          </div>
+
+          <!-- Stat 4 -->
+          <div class="flex flex-col items-center justify-center gap-2 stat-counter-item" data-aos="fade-up"
+            data-aos-delay="350">
+            <div
+              class="text-4xl md:text-5xl lg:text-6xl font-extrabold font-outfit text-brand-accent flex items-center">
+              24/7
+            </div>
+            <span class="text-sm md:text-base font-medium text-white/80">Support Availability</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9 — CONTACT SECTION -->
+    <section id="contact" class="py-6 lg:py-24 px-0 md:px-8 xl:px-16 bg-brand-bg relative overflow-hidden">
+      <div
+        class="absolute -left-40 -bottom-40 w-96 h-96 bg-brand-primary/5 rounded-full blur-[100px] pointer-events-none">
+      </div>
+
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+
+          <!-- LEFT: Contact Details -->
+          <div class="lg:col-span-5 flex flex-col px-4 lg:px-0 justify-between gap-8 contact-details-trig"
+            data-aos="fade-up">
+            <div class="space-y-6">
+              <span
+                class="text-brand-accent font-semibold text-sm uppercase tracking-widest block mb-2 contact-badge">Get
+                In Touch</span>
+              <h2
+                class="text-2xl md:text-4xl font-extrabold font-outfit text-brand-primary tracking-tight contact-title">
+                Request a Free Quote
+              </h2>
+              <p class="text-brand-dark/70 text-xs md:text-base leading-relaxed contact-desc">
+                Partner with UrbanBridge Logistics for professional operations. Let our team customize a warehouse
+                layout
+                and pricing scheme that helps you scale.
+              </p>
+
+              <div class="space-y-6 pt-6 contact-items">
+                <!-- Phone -->
+                <div class="flex items-center gap-4 contact-item">
+                  <div
+                    class="w-12 h-12 bg-brand-primary text-white rounded-xl flex items-center justify-center shadow-md">
+                    <i data-lucide="phone" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs text-brand-dark/60 font-bold uppercase tracking-wide">Call Us Directly</p>
+                    <a href="tel:+65 84672723"
+                      class="text-sm md:text-base font-bold text-brand-primary hover:text-brand-accent transition-colors">+65
+                      84672723</a>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="flex items-center gap-4 contact-item">
+                  <div
+                    class="w-12 h-12 bg-brand-primary text-white rounded-xl flex items-center justify-center shadow-md">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs text-brand-dark/60 font-bold uppercase tracking-wide">Email Inquiries</p>
+                    <a href="mailto:operations@urbanbridgelogistics.com"
+                      class="text-sm md:text-base font-bold text-brand-primary hover:text-brand-accent transition-colors break-all">operations@urbanbridgelogistics.com</a>
+                  </div>
+                </div>
+
+                <!-- Location -->
+                <div class="flex items-center gap-4 contact-item">
+                  <div
+                    class="w-12 h-12 bg-brand-primary text-white rounded-xl flex items-center justify-center shadow-md">
+                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs text-brand-dark/60 font-bold uppercase tracking-wide">Main Office & Warehouse</p>
+                    <p class="text-sm md:text-base font-bold text-brand-primary">68 Circular Road, #02-01, Singapore
+                      049422</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick feedback note -->
+            <div
+              class="bg-brand-primary/5 border border-brand-primary/10 p-5 rounded-xl flex items-start gap-3 contact-note">
+              <i data-lucide="info" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+              <p class="text-xs text-brand-dark/70 leading-relaxed">
+                <strong>Need emergency supply labor or storage?</strong> Call our direct operations hotline for
+                immediate assistance.
+              </p>
+            </div>
+          </div>
+
+          <!-- RIGHT: Large Form -->
+          <div class="lg:col-span-7 contact-form-trig">
+            <div
+              class="bg-white rounded-premium border border-gray-100 shadow-premium p-4 lg:p-8 relative overflow-hidden contact-form-card"
+              data-aos="fade-up" data-aos-delay="150">
+              <h3 class="text-xl font-bold font-outfit text-brand-primary mb-3 lg:mb-6 flex items-center gap-2">
+                <i data-lucide="file-text" class="w-5 h-5 text-brand-accent"></i>
+                Detailed Inquiries Form
+              </h3>
+
+              <form id="contact-quote-form" class="space-y-4 lg:space-y-6" novalidate>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+                  <!-- Full Name -->
+                  <div>
+                    <label for="contact-name" class="block text-xs font-semibold text-brand-dark/80 mb-2">Full Name
+                      <span class="text-red-500">*</span></label>
+                    <div class="relative">
+                      <input type="text" id="contact-name" name="name" required
+                        class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl"
+                        placeholder="John Doe">
+                      <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Please enter
+                        your
+                        name</span>
+                    </div>
+                  </div>
+
+                  <!-- Company Name -->
+                  <div>
+                    <label for="contact-company" class="block text-xs font-semibold text-brand-dark/80 mb-2">Company
+                      Name
+                      <span class="text-red-500">*</span></label>
+                    <div class="relative">
+                      <input type="text" id="contact-company" name="company" required
+                        class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl"
+                        placeholder="Company Pte Ltd">
+                      <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Company name
+                        required</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+                  <!-- Email -->
+                  <div>
+                    <label for="contact-email" class="block text-xs font-semibold text-brand-dark/80 mb-2">Email Address
+                      <span class="text-red-500">*</span></label>
+                    <div class="relative">
+                      <input type="email" id="contact-email" name="email" required
+                        class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl"
+                        placeholder="john@company.com">
+                      <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Enter a valid
+                        email</span>
+                    </div>
+                  </div>
+
+                  <!-- Phone -->
+                  <div>
+                    <label for="contact-phone" class="block text-xs font-semibold text-brand-dark/80 mb-2">Phone Number
+                      <span class="text-red-500">*</span></label>
+                    <div class="relative">
+                      <input type="tel" id="contact-phone" name="phone" required
+                        class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl"
+                        placeholder="+91  9123 4567">
+                      <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Enter a valid
+                        phone number</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
+                  <!-- Service Required -->
+                  <div>
+                    <label for="contact-service" class="block text-xs font-semibold text-brand-dark/80 mb-2">Service
+                      Required <span class="text-red-500">*</span></label>
+                    <div class="relative">
+                      <select id="contact-service" name="service" required
+                        class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl text-brand-dark/95">
+                        <option value="" disabled selected>Choose service</option>
+                        <option value="loading-unloading">Loading & Unloading</option>
+                        <option value="storage-solutions">Storage Solutions</option>
+                        <option value="packing-services">Packing Services</option>
+                        <option value="fulfillment-services">Fulfillment Services</option>
+                        <option value="materials-supply">Materials Supply</option>
+                        <option value="warehouse-staff">Warehouse Staff</option>
+                        <option value="reverse-logistics">Reverse Logistics & Returns</option>
+                        <option value="kitting-assembly">Kitting & Value-Added Services</option>
+                        <option value="inventory-auditing">Inventory Auditing & Cycle Counting</option>
+                        <option value="last-mile-delivery">Last-Mile & Distribution</option>
+                        <option value="climate-controlled">Climate-Controlled Storage</option>
+                        <option value="supply-chain-analytics">Supply Chain Optimization</option>
+                      </select>
+                      <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Select a
+                        service</span>
+                    </div>
+                  </div>
+
+                  <!-- Storage Space Required -->
+                  <div>
+                    <label for="contact-space" class="block text-xs font-semibold text-brand-dark/80 mb-2">Storage Space
+                      Required <span class="text-red-500">*</span></label>
+                    <div class="relative">
+                      <select id="contact-space" name="space" required
+                        class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl text-brand-dark/95">
+                        <option value="" disabled selected>Select space</option>
+                        <option value="under-50">Under 50 Pallet Spaces</option>
+                        <option value="50-200">50 - 200 Pallet Spaces</option>
+                        <option value="200-500">200 - 500 Pallet Spaces</option>
+                        <option value="over-500">Over 500 Pallet Spaces</option>
+                        <option value="manpower-only">Manpower Supply Only</option>
+                        <option value="not-sure">Not Sure / Negotiable</option>
+                      </select>
+                      <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Select storage
+                        space</span>
+                    </div>
+                  </div>
+
+                  <!-- Project Duration -->
+                  <div>
+                    <label for="contact-duration" class="block text-xs font-semibold text-brand-dark/80 mb-2">Project
+                      Duration <span class="text-red-500">*</span></label>
+                    <div class="relative">
+                      <select id="contact-duration" name="duration" required
+                        class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl text-brand-dark/95">
+                        <option value="" disabled selected>Select duration</option>
+                        <option value="short-term">Short-Term (< 3 Months)</option>
+                        <option value="medium-term">Medium-Term (3-12 Months)</option>
+                        <option value="long-term">Long-Term (> 1 Year)</option>
+                        <option value="ad-hoc">Ad-Hoc / Single Project</option>
+                      </select>
+                      <span class="error-msg text-red-500 text-[10px] absolute -bottom-4 left-0 hidden">Select a
+                        duration</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Message -->
+                <div>
+                  <label for="contact-message" class="block text-xs font-semibold text-brand-dark/80 mb-2">Your
+                    Requirements / Message</label>
+                  <textarea id="contact-message" name="message" rows="3"
+                    class="form-input w-full px-3 py-2 sm:px-4 sm:py-3 text-sm bg-brand-bg/50 border border-gray-200 rounded-xl"
+                    placeholder="Tell us more about your inventory type, handling requirements, special instructions, and deployment schedule."></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit"
+                  class="w-full bg-brand-primary hover:bg-brand-secondary text-white font-bold py-3 px-4 lg:py-4 lg:px-8 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg font-outfit uppercase tracking-wider text-xs sm:text-sm focus:outline-none flex items-center justify-center gap-2 mt-4 hover:scale-[1.01]">
+                  Request Customized Proposal
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10 — CTA SECTION -->
+    <section class="py-6 md:py-20 px-4 md:px-8 xl:px-16 bg-white relative overflow-hidden">
+      <div class="max-w-6xl mx-auto relative z-10 cta-container" data-aos="fade-up">
+        <div
+          class="bg-gradient-to-r from-brand-primary to-brand-secondary rounded-premium p-8 md:p-16 text-center text-white relative overflow-hidden shadow-2xl border border-white/10">
+          <!-- Accent circles inside banner -->
+          <div class="absolute -top-32 -left-32 w-64 h-64 bg-brand-accent/20 rounded-full blur-2xl"></div>
+          <div class="absolute -bottom-32 -right-32 w-64 h-64 bg-brand-accent/20 rounded-full blur-2xl"></div>
+
+          <span
+            class="inline-block bg-brand-accent/15 border border-brand-accent/30 text-brand-lightGold text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-6">
+            Optimize Operations
+          </span>
+
+          <h2 class="text-xl sm:text-3xl md:text-5xl font-extrabold font-outfit mb-6 max-w-3xl mx-auto leading-tight">
+            Ready to Optimize Your Warehousing Operations?
+          </h2>
+
+          <p class="text-xs sm:text-sm md:text-base text-white/80 max-w-xl mx-auto mb-8 font-normal leading-relaxed">
+            Contact UrbanBridge Logistics today. Receive custom configurations and scalable warehousing quotes for your
+            Singapore business.
+          </p>
+
+          <button onclick="openQuoteModal()"
+            class="inline-flex items-center justify-center bg-brand-accent hover:bg-brand-lightGold text-brand-dark px-4 md:px-8 py-4 md:py-4 rounded-full font-bold uppercase tracking-wider text-xs md:text-sm transition-all duration-300 shadow-lg shadow-brand-accent/20 hover:scale-105 group cta-btn">
+            Get Your Free Quote Today
+            <i data-lucide="arrow-right" class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1"></i>
+          </button>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- SECTION 11 — FOOTER -->
@@ -2094,7 +2117,7 @@
           </li>
           <li class="flex items-center gap-3">
             <i data-lucide="phone" class="w-4 h-4 text-brand-accent shrink-0"></i>
-            <a href="tel:+91 88888888" class="hover:text-brand-accent transition-colors">+65 84672723</a>
+            <a href="tel:+65 84672723" class="hover:text-brand-accent transition-colors">+65 84672723</a>
           </li>
           <li class="flex items-center gap-3">
             <i data-lucide="mail" class="w-4 h-4 text-brand-accent shrink-0"></i>
@@ -2110,6 +2133,8 @@
     <div
       class="max-w-7xl mx-auto pt-8 border-t border-white/10 text-center text-xs text-white/50 flex flex-col sm:flex-row items-center justify-between gap-4">
       <p>Copyright &copy; 2026 UrbanBridge Logistics. All rights reserved.</p>
+      <p>Designed and Developed by <a href="https://theateliercreation.com/" target="_blank" rel="noopener noreferrer"
+          class="text-brand-accent font-medium !text-xs">Atelier</a></p>
       <div class="flex gap-4">
         <a href="#" class="hover:text-brand-accent transition-colors">Privacy Policy</a>
         <span>&bull;</span>
@@ -2359,21 +2384,21 @@
       const seeMoreBtn = document.getElementById("services-see-more-btn");
       const seeMoreText = document.getElementById("see-more-text");
       const seeMoreIcon = document.getElementById("see-more-icon");
-      
+
       let isServicesExpanded = false;
 
       if (seeMoreBtn) {
         seeMoreBtn.addEventListener("click", () => {
           const hiddenServices = document.querySelectorAll(".desktop-hidden-service");
-          
+
           if (!isServicesExpanded) {
             // EXPAND
             hiddenServices.forEach(el => {
               el.classList.remove("lg:hidden");
             });
-            
+
             // Staggered reveal animation
-            gsap.fromTo(hiddenServices, 
+            gsap.fromTo(hiddenServices,
               { opacity: 0, y: 25 },
               { opacity: 1, y: 0, duration: 0.5, stagger: 0.1, ease: "power2.out" }
             );
@@ -2381,7 +2406,7 @@
             // Update button text and rotate chevron
             if (seeMoreText) seeMoreText.innerText = "Show Less Services";
             if (seeMoreIcon) gsap.to(seeMoreIcon, { rotate: 180, duration: 0.3 });
-            
+
             isServicesExpanded = true;
           } else {
             // COLLAPSE
@@ -2395,7 +2420,7 @@
                 hiddenServices.forEach(el => {
                   el.classList.add("lg:hidden");
                 });
-                
+
                 // Scroll smoothly back to services section top
                 const servicesSec = document.getElementById("services");
                 if (servicesSec) {
@@ -2407,7 +2432,7 @@
             // Update button text and reset chevron rotation
             if (seeMoreText) seeMoreText.innerText = "See More Services";
             if (seeMoreIcon) gsap.to(seeMoreIcon, { rotate: 0, duration: 0.3 });
-            
+
             isServicesExpanded = false;
           }
         });
@@ -2440,22 +2465,24 @@
       // 1. PRELOADER TERMINATOR
       // ==========================================
       const preloader = document.getElementById("preloader");
-      window.addEventListener("load", () => {
+      document.addEventListener("DOMContentLoaded", () => {
         setTimeout(() => {
-          preloader.style.opacity = "0";
-          preloader.style.visibility = "hidden";
-          triggerPageLoadAnimations();
-        }, 600);
+          if (preloader) {
+            preloader.style.opacity = "0";
+            preloader.style.visibility = "hidden";
+            triggerPageLoadAnimations();
+          }
+        }, 300);
       });
 
-      // Backup check in case load event takes too long
+      // Backup check in case DOMContentLoaded is delayed
       setTimeout(() => {
-        if (preloader.style.opacity !== "0") {
+        if (preloader && preloader.style.opacity !== "0") {
           preloader.style.opacity = "0";
           preloader.style.visibility = "hidden";
           triggerPageLoadAnimations();
         }
-      }, 2500);
+      }, 1000);
 
       // ==========================================
       // 2. STICKY NAVBAR ACTION
